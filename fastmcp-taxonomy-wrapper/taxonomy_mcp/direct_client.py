@@ -4,6 +4,7 @@ import logging
 from typing import Any, Dict, List, Optional
 import os
 import sys
+import re
 
 # Add the project root to the path so we can import taxonomy_kb
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -113,55 +114,263 @@ class DirectTaxonomyClient:
             raise APIError(f"Search failed: {str(e)}")
     
     async def _fallback_search(self, query: str, limit: int = 10) -> Dict[str, Any]:
-        """Fallback search using direct database queries."""
+        """Enhanced fallback search using improved database queries."""
         try:
-            # Simple text search in concept names and labels
             import sqlite3
             conn = sqlite3.connect(self.db_path)
             cursor = conn.cursor()
             
-            # Search in concept names and labels
-            search_term = f"%{query.lower()}%"
+            # Simple approach: use the first keyword from the query
+            query_lower = query.lower().strip()
+            
+            # Extract keywords safely
+            try:
+                keywords = self._extract_keywords_simple(query_lower)
+            except Exception:
+                # Fallback to simple word extraction
+                words = query_lower.split()
+                keywords = [word for word in words if len(word) > 2]
+            
+            results = []
+            
+            # Search using each keyword
+            for keyword in keywords[:3]:  # Limit to first 3 keywords
+                search_term = f"%{keyword}%"
+                
+                cursor.execute("""
+                    SELECT id, name, namespace, data_type, period_type, balance_type, 
+                           abstract, taxonomy_source, labels, documentation
+                    FROM concepts 
+                    WHERE LOWER(name) LIKE ? OR LOWER(labels) LIKE ?
+                    LIMIT ?
+                """, (search_term, search_term, limit))
+                
+                rows = cursor.fetchall()
+                for row in rows:
+                    concept_data = self._row_to_concept_dict(row, base_score=0.8)
+                    results.append(concept_data)
+            
+            # If no results with keywords, try the original query
+            if not results:
+                search_term = f"%{query_lower}%"
+                cursor.execute("""
+                    SELECT id, name, namespace, data_type, period_type, balance_type, 
+                           abstract, taxonomy_source, labels, documentation
+                    FROM concepts 
+                    WHERE LOWER(name) LIKE ? OR LOWER(labels) LIKE ?
+                    LIMIT ?
+                """, (search_term, search_term, limit))
+                
+                rows = cursor.fetchall()
+                for row in rows:
+                    concept_data = self._row_to_concept_dict(row, base_score=0.6)
+                    results.append(concept_data)
+            
+            conn.close()
+            
+            # Remove duplicates and sort by score
+            unique_results = []
+            seen_ids = set()
+            for result in results:
+                if result['id'] not in seen_ids:
+                    unique_results.append(result)
+                    seen_ids.add(result['id'])
+            
+            unique_results.sort(key=lambda x: x['score'], reverse=True)
+            
+            return {
+                "query": query,
+                "results": unique_results[:limit],
+                "total": len(unique_results[:limit])
+            }
+            
+        except Exception as e:
+            logger.error(f"Enhanced fallback search failed: {e}")
+            return {"query": query, "results": [], "total": 0}
+    
+    def _extract_keywords_simple(self, query: str) -> List[str]:
+        """Simple keyword extraction without complex processing."""
+        # Basic stop words
+        stop_words = {
+            'what', 'is', 'are', 'the', 'a', 'an', 'and', 'or', 'but', 'in', 'on', 'at', 'to', 
+            'for', 'of', 'with', 'by', 'from', 'about', 'as', 'into', 'through', 'during',
+            'before', 'after', 'above', 'below', 'up', 'down', 'out', 'off', 'over', 'under',
+            'again', 'further', 'then', 'once', 'definition', 'define', 'explain', 'describe',
+            'find', 'search', 'look', 'help', 'show', 'tell', 'give', 'get'
+        }
+        
+        # Simple split and filter, remove punctuation
+        import re
+        words = re.findall(r'\b\w+\b', query.lower())
+        keywords = [word for word in words if word not in stop_words and len(word) > 2]
+        
+        return keywords
+    
+    def _extract_keywords(self, query: str) -> List[str]:
+        """Extract meaningful keywords from query."""
+        # Remove common words and extract key terms
+        stop_words = {
+            'what', 'is', 'are', 'the', 'a', 'an', 'and', 'or', 'but', 'in', 'on', 'at', 'to', 
+            'for', 'of', 'with', 'by', 'from', 'about', 'as', 'into', 'through', 'during',
+            'before', 'after', 'above', 'below', 'up', 'down', 'out', 'off', 'over', 'under',
+            'again', 'further', 'then', 'once', 'definition', 'define', 'explain', 'describe',
+            'find', 'search', 'look', 'help', 'show', 'tell', 'give', 'get'
+        }
+        
+        # Clean and split query
+        words = re.findall(r'\b\w+\b', query.lower())
+        keywords = [word for word in words if word not in stop_words and len(word) > 2]
+        
+        # Add common financial terms mapping
+        term_mapping = {
+            'revenue': ['income', 'sales', 'turnover', 'receipts', 'fees'],
+            'asset': ['property', 'resource', 'holding', 'investment'],
+            'liability': ['debt', 'obligation', 'payable', 'loan'],
+            'equity': ['capital', 'ownership', 'stock', 'share'],
+            'expense': ['cost', 'expenditure', 'outlay', 'spending'],
+            'cash': ['money', 'funds', 'liquid', 'currency'],
+            'profit': ['earnings', 'income', 'gain', 'margin'],
+            'loss': ['deficit', 'shortfall', 'negative'],
+            'inventory': ['stock', 'goods', 'merchandise'],
+            'receivable': ['receivables', 'amounts', 'due'],
+            'payable': ['payables', 'amounts', 'owed']
+        }
+        
+        # Expand keywords with synonyms
+        expanded_keywords = keywords.copy()
+        for keyword in keywords:
+            if keyword in term_mapping:
+                expanded_keywords.extend(term_mapping[keyword])
+        
+        return list(set(expanded_keywords))
+    
+    def _search_exact_names(self, cursor, keywords: List[str], limit: int) -> List[Dict]:
+        """Search for exact keyword matches in concept names."""
+        results = []
+        
+        for keyword in keywords[:3]:  # Limit to top 3 keywords
+            search_term = f"%{keyword}%"
             cursor.execute("""
                 SELECT id, name, namespace, data_type, period_type, balance_type, 
                        abstract, taxonomy_source, labels, documentation
                 FROM concepts 
-                WHERE LOWER(name) LIKE ? OR LOWER(labels) LIKE ?
+                WHERE LOWER(name) LIKE ?
+                ORDER BY 
+                    CASE 
+                        WHEN LOWER(name) = ? THEN 1.0
+                        WHEN LOWER(name) LIKE ? THEN 0.9
+                        WHEN LOWER(name) LIKE ? THEN 0.8
+                        ELSE 0.7
+                    END DESC
                 LIMIT ?
-            """, (search_term, search_term, limit))
+            """, (search_term, keyword, f"{keyword}%", f"%{keyword}%", limit))
             
             rows = cursor.fetchall()
-            conn.close()
-            
-            results = []
             for row in rows:
-                concept_data = {
-                    "id": row[0],
-                    "name": row[1],
-                    "namespace": row[2],
-                    "data_type": row[3],
-                    "period_type": row[4],
-                    "balance_type": row[5],
-                    "abstract": bool(row[6]),
-                    "taxonomy_source": row[7],
-                    "labels": eval(row[8]) if row[8] else {},
-                    "documentation": row[9],
-                    "score": 0.8,  # Default score for fallback
-                    "description": eval(row[8]).get('standard', row[1]) if row[8] else row[1],
-                    "type": row[3],  # Add type field for compatibility
-                    "taxonomy": row[7]  # Add taxonomy field for compatibility
-                }
+                concept_data = self._row_to_concept_dict(row, base_score=0.9)
                 results.append(concept_data)
+        
+        return results
+    
+    def _search_partial_names(self, cursor, keywords: List[str], limit: int) -> List[Dict]:
+        """Search for partial matches in concept names."""
+        results = []
+        
+        # Create a broader search pattern
+        search_patterns = []
+        for keyword in keywords:
+            search_patterns.extend([
+                f"%{keyword}%",
+                f"%{keyword[:4]}%",  # First 4 characters
+                f"%{keyword[-4:]}%"   # Last 4 characters
+            ])
+        
+        for pattern in search_patterns[:5]:  # Limit patterns
+            cursor.execute("""
+                SELECT id, name, namespace, data_type, period_type, balance_type, 
+                       abstract, taxonomy_source, labels, documentation
+                FROM concepts 
+                WHERE LOWER(name) LIKE ?
+                LIMIT ?
+            """, (pattern, limit))
             
-            return {
-                "query": query,
-                "results": results,
-                "total": len(results)
-            }
-            
-        except Exception as e:
-            logger.error(f"Fallback search failed: {e}")
-            return {"query": query, "results": [], "total": 0}
+            rows = cursor.fetchall()
+            for row in rows:
+                concept_data = self._row_to_concept_dict(row, base_score=0.6)
+                results.append(concept_data)
+        
+        return results
+    
+    def _search_text_fields(self, cursor, query: str, limit: int) -> List[Dict]:
+        """Search in labels and documentation fields."""
+        results = []
+        
+        search_term = f"%{query}%"
+        cursor.execute("""
+            SELECT id, name, namespace, data_type, period_type, balance_type, 
+                   abstract, taxonomy_source, labels, documentation
+            FROM concepts 
+            WHERE LOWER(labels) LIKE ? OR LOWER(documentation) LIKE ?
+            ORDER BY 
+                CASE 
+                    WHEN LOWER(labels) LIKE ? THEN 0.7
+                    WHEN LOWER(documentation) LIKE ? THEN 0.5
+                    ELSE 0.3
+                END DESC
+            LIMIT ?
+        """, (search_term, search_term, f"%{query}%", f"%{query}%", limit))
+        
+        rows = cursor.fetchall()
+        for row in rows:
+            concept_data = self._row_to_concept_dict(row, base_score=0.4)
+            results.append(concept_data)
+        
+        return results
+    
+    def _search_fuzzy_concepts(self, cursor, keywords: List[str], limit: int) -> List[Dict]:
+        """Fuzzy search for related concepts."""
+        results = []
+        
+        # Search for concepts that might be related to the keywords
+        for keyword in keywords[:2]:
+            # Look for concepts containing parts of the keyword
+            if len(keyword) >= 4:
+                partial = keyword[:3]  # First 3 characters
+                cursor.execute("""
+                    SELECT id, name, namespace, data_type, period_type, balance_type, 
+                           abstract, taxonomy_source, labels, documentation
+                    FROM concepts 
+                    WHERE LOWER(name) LIKE ? OR LOWER(name) LIKE ?
+                    LIMIT ?
+                """, (f"%{partial}%", f"%{keyword[-3:]}%", limit))
+                
+                rows = cursor.fetchall()
+                for row in rows:
+                    concept_data = self._row_to_concept_dict(row, base_score=0.3)
+                    results.append(concept_data)
+        
+        return results
+    
+    def _row_to_concept_dict(self, row, base_score: float = 0.5) -> Dict:
+        """Convert database row to concept dictionary."""
+        labels = eval(row[8]) if row[8] else {}
+        
+        return {
+            "id": row[0],
+            "name": row[1],
+            "namespace": row[2],
+            "data_type": row[3],
+            "period_type": row[4],
+            "balance_type": row[5],
+            "abstract": bool(row[6]),
+            "taxonomy_source": row[7],
+            "labels": labels,
+            "documentation": row[9],
+            "score": base_score,
+            "description": labels.get('standard', row[1]) if labels else row[1],
+            "type": row[3],
+            "taxonomy": row[7]
+        }
     
     async def get_concept_details(
         self,
@@ -427,48 +636,64 @@ class DirectTaxonomyClient:
         max_results: int = 10,
         include_explanations: bool = True
     ) -> Dict[str, Any]:
-        """Fallback natural language query using search."""
+        """Enhanced fallback natural language query using improved search."""
         try:
-            # Use search as fallback
+            # Extract intent and keywords from the query
+            query_lower = query.lower().strip()
+            keywords = self._extract_keywords(query_lower)
+            
+            # Determine query intent
+            intent = self._classify_query_intent(query_lower)
+            
+            # Use enhanced search with intent-based optimization
             search_result = await self._fallback_search(query, max_results)
             
-            # Get details for first few concepts
+            # Get details for top concepts
             concepts = []
-            for result in search_result["results"][:3]:
+            for result in search_result["results"][:5]:  # Get more details for better answers
                 try:
                     details = await self.get_concept_details(result["id"])
                     concepts.append(details["concept"])
                 except Exception:
                     concepts.append(result)
             
-            # Generate simple answer
-            if concepts:
-                answer = f"Found {len(concepts)} relevant concepts for '{query}'. The most relevant is {concepts[0]['name']} from {concepts[0]['taxonomy_source']}."
-                confidence = 0.7
-            else:
-                answer = f"No concepts found for query: {query}"
-                confidence = 0.0
+            # Generate intelligent answer based on intent and results
+            answer, explanation, confidence = self._generate_intent_based_answer(
+                query, intent, concepts, keywords
+            )
+            
+            # Try to get relationships if relevant
+            relationships = []
+            if intent in ["definition", "components", "hierarchy"] and concepts:
+                try:
+                    for concept in concepts[:2]:  # Limit to top 2 concepts
+                        rel_result = await self.query_relationships(concept["id"])
+                        relationships.extend(rel_result.get("relationships", [])[:3])
+                except Exception:
+                    pass
             
             return {
                 "query": query,
                 "answer": answer,
                 "concepts": concepts,
-                "relationships": [],
+                "relationships": relationships[:5],  # Limit relationships
                 "calculations": [],
-                "explanation": "Results from simple text search fallback" if include_explanations else None,
+                "explanation": explanation if include_explanations else None,
                 "confidence": confidence,
                 "sources": [c["id"] for c in concepts],
                 "metadata": {
                     "execution_time_ms": 0,
                     "total_concepts": len(concepts),
-                    "total_relationships": 0,
+                    "total_relationships": len(relationships),
                     "total_calculations": 0,
-                    "fallback_mode": True
+                    "fallback_mode": True,
+                    "intent": intent,
+                    "keywords": keywords
                 }
             }
             
         except Exception as e:
-            logger.error(f"Fallback natural language query failed: {e}")
+            logger.error(f"Enhanced fallback natural language query failed: {e}")
             return {
                 "query": query,
                 "answer": f"Query processing failed: {str(e)}",
@@ -480,6 +705,124 @@ class DirectTaxonomyClient:
                 "sources": [],
                 "metadata": {"error": str(e)}
             }
+    
+    def _classify_query_intent(self, query: str) -> str:
+        """Classify the intent of a natural language query."""
+        query_lower = query.lower()
+        
+        # Definition patterns
+        if any(pattern in query_lower for pattern in [
+            'what is', 'what are', 'define', 'definition', 'explain', 'describe',
+            'meaning of', 'tell me about', 'what does', 'what do'
+        ]):
+            return "definition"
+        
+        # Component/structure patterns
+        elif any(pattern in query_lower for pattern in [
+            'components', 'parts', 'elements', 'structure', 'consists of',
+            'includes', 'contains', 'made up of', 'composition'
+        ]):
+            return "components"
+        
+        # Relationship patterns
+        elif any(pattern in query_lower for pattern in [
+            'relationship', 'related to', 'connection', 'linked', 'associated',
+            'how relate', 'difference between', 'compare'
+        ]):
+            return "relationship"
+        
+        # Hierarchy patterns
+        elif any(pattern in query_lower for pattern in [
+            'hierarchy', 'parent', 'child', 'level', 'structure', 'organization',
+            'under', 'above', 'below', 'within'
+        ]):
+            return "hierarchy"
+        
+        # Calculation patterns
+        elif any(pattern in query_lower for pattern in [
+            'calculate', 'calculation', 'formula', 'how to calculate',
+            'sum', 'total', 'computed', 'derived'
+        ]):
+            return "calculation"
+        
+        # Search patterns
+        elif any(pattern in query_lower for pattern in [
+            'find', 'search', 'look for', 'show me', 'list', 'what',
+            'which', 'identify', 'locate'
+        ]):
+            return "search"
+        
+        # Default
+        else:
+            return "general"
+    
+    def _generate_intent_based_answer(
+        self, query: str, intent: str, concepts: List[Dict], keywords: List[str]
+    ) -> tuple:
+        """Generate answer based on query intent and results."""
+        if not concepts:
+            return f"No relevant concepts found for query: '{query}'", None, 0.0
+        
+        top_concept = concepts[0]
+        concept_name = top_concept.get('name', 'Unknown')
+        concept_taxonomy = top_concept.get('taxonomy_source', 'Unknown')
+        concept_type = top_concept.get('data_type', 'Unknown')
+        
+        if intent == "definition":
+            # Definition intent
+            answer = f"{concept_name} is a {concept_type} financial concept from the {concept_taxonomy} taxonomy."
+            
+            # Add label information if available
+            labels = top_concept.get('labels', {})
+            if labels.get('standard') and labels['standard'] != concept_name:
+                answer += f" It is commonly referred to as '{labels['standard']}'."
+            
+            # Add documentation if available
+            documentation = top_concept.get('documentation')
+            if documentation:
+                answer += f" {documentation}"
+            
+            explanation = f"This definition is based on the {concept_taxonomy} taxonomy standard."
+            confidence = 0.9
+            
+        elif intent == "components":
+            # Components intent
+            if len(concepts) > 1:
+                related_names = [c.get('name', 'Unknown') for c in concepts[1:4]]
+                answer = f"{concept_name} is related to several concepts including: {', '.join(related_names)}."
+            else:
+                answer = f"{concept_name} is a {concept_type} concept that may have components defined in the {concept_taxonomy} taxonomy."
+            
+            explanation = "Component information would be available through calculation relationships in the taxonomy."
+            confidence = 0.7
+            
+        elif intent == "hierarchy":
+            # Hierarchy intent
+            answer = f"{concept_name} exists within the hierarchical structure of the {concept_taxonomy} taxonomy."
+            explanation = "The exact hierarchical position can be determined through presentation relationships."
+            confidence = 0.7
+            
+        elif intent == "relationship":
+            # Relationship intent
+            if len(concepts) > 1:
+                answer = f"{concept_name} is related to {len(concepts)-1} other financial concepts in the taxonomy."
+            else:
+                answer = f"{concept_name} has various relationships with other concepts in the {concept_taxonomy} taxonomy."
+            
+            explanation = "Relationships include parent-child, summation, and other semantic connections."
+            confidence = 0.8
+            
+        else:
+            # General/search intent
+            if len(concepts) == 1:
+                answer = f"Found {concept_name}, a {concept_type} concept from the {concept_taxonomy} taxonomy."
+            else:
+                answer = f"Found {len(concepts)} relevant concepts for '{query}'. The most relevant is {concept_name} from {concept_taxonomy}."
+            
+            explanation = f"Results based on keyword matching: {', '.join(keywords[:3])}."
+            confidence = 0.8
+        
+        return answer, explanation, confidence
     
     async def health_check(self) -> Dict[str, Any]:
         """Check system health status."""
