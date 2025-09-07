@@ -1,0 +1,428 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+# Dump file
+*.stackdump
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# Linux
+*~
+
+# temporary files which can be created if a process still has a handle open of a deleted file
+.fuse_hidden*
+
+# KDE directory preferences
+.directory
+
+# Linux trash folder which might appear on any partition or disk
+.Trash-*
+
+# .nfs files are created when an open file is removed but is still being accessed
+.nfs*
+
+# Project specific
+taxonomy.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Test output
+test_output/
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+.hypothesis/
+
+# Documentation builds
+docs/_build/
+site/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Virtual environments (except for the one in fastmcp-taxonomy-wrapper)
+venv*/
+.virtualenv/
+
+# Keep the fastmcp-taxonomy-wrapper venv
+!fastmcp-taxonomy-wrapper/venv/
+
+# Node modules (if any frontend components)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+
+# Cache directories
+.cache/
+__pycache__/
+
+# Configuration files with secrets
+config.py
+.env.local
+.env.production
+.env.staging
+.env.development
+
+# Database backups
+*.backup
+*.dump
+
+# Large data files
+*.tar.gz
+*.zip
+*.rar
+
+# Model files (if any ML components)
+*.model
+*.pkl
+*.pickle
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary upload files
+uploads/
+temp_uploads/
+
+# Session files
+*.session
+sessions/
+
+# Lock files
+*.lock
+
+# PID files
+*.pid
+
+# Socket files
+*.sock
+*.socket
+
+# State files
+*.state
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output
+
+# Backup and version files
+*.version
+*.versions
+
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.dylib
+
+# Test databases
+test_*.db
+test_*.sqlite
+test_*.sqlite3
+
+# Development databases
+dev_*.db
+dev_*.sqlite
+dev_*.sqlite3
+
+# MCP specific
+mcp_logs/
+mcp_cache/
+mcp_temp/
+
+# FastAPI specific
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pydantic specific
+pydantic/
+
+# Taxonomy specific
+*.xsd
+*.xslt
+*.xml (except for configuration files)
+!*.xml
+
+# Index files
+*.idx
+*.index
+
+# Cache files
+*.cache
+*.pyc
+
+# Runtime configuration
+runtime_config.json
+local_config.json
+
+# Data exports
+exports/
+data_exports/
+
+# Generated files
+generated/
+auto_generated/
+
+# Documentation PDFs
+*.pdf
+
+# Temporary scripts
+temp_scripts/
+tmp_scripts/
+
+# Archive files
+archives/
+old_versions/
+
+# Debug files
+debug/
+debug_logs/
+
+# Performance profiles
+*.prof
+*.profile
+
+# Memory dumps
+*.dmp
+*.core
+
+# System specific
+# Windows
+*.sys
+*.dll
+
+# macOS
+*.app
+*.bundle
+
+# Linux
+*.so
+*.a
