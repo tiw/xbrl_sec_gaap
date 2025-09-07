@@ -1,0 +1,481 @@
+{
+  "theme": "expenses",
+  "taxonomy": "srt-2025",
+  "concept_count": 11,
+  "concepts": {
+    "ConsolidatedOilAndGasProductionCostsPerUnitOfProduction": {
+      "element": {
+        "name": "ConsolidatedOilAndGasProductionCostsPerUnitOfProduction",
+        "id": "srt_ConsolidatedOilAndGasProductionCostsPerUnitOfProduction",
+        "type": "srt-types:perUnitItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Average Production Cost Per Unit"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1204",
+            "Paragraph": "b",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ExtensionsDiscoveriesAdditionsAndImprovedRecoveryLessRelatedCosts": {
+      "element": {
+        "name": "ExtensionsDiscoveriesAdditionsAndImprovedRecoveryLessRelatedCosts",
+        "id": "srt_ExtensionsDiscoveriesAdditionsAndImprovedRecoveryLessRelatedCosts",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Extension, Discovery, and Improved Recovery"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "IncreaseDecreaseInEstimatedFutureDevelopmentCosts": {
+      "element": {
+        "name": "IncreaseDecreaseInEstimatedFutureDevelopmentCosts",
+        "id": "srt_IncreaseDecreaseInEstimatedFutureDevelopmentCosts",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Estimated Future Development Cost, Increase (Decrease)"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateAndAccumulatedDepreciationDisclosureTextBlock": {
+      "element": {
+        "name": "RealEstateAndAccumulatedDepreciationDisclosureTextBlock",
+        "id": "srt_RealEstateAndAccumulatedDepreciationDisclosureTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate and Accumulated Depreciation Disclosure [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "RealEstateAndAccumulatedDepreciationDisclosureTextBlock",
+          "to": "RealEstateAndAccumulatedDepreciationOtherRequiredDisclosuresAbstract",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationDisclosureTextBlock",
+          "to": "RealEstateAndAccumulatedDepreciationByPropertyTable",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateAndAccumulatedDepreciationAmountOfEncumbrances": {
+      "element": {
+        "name": "RealEstateAndAccumulatedDepreciationAmountOfEncumbrances",
+        "id": "srt_RealEstateAndAccumulatedDepreciationAmountOfEncumbrances",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate and Accumulated Depreciation, Amount of Encumbrances"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateAndAccumulatedDepreciationLineItems": {
+      "element": {
+        "name": "RealEstateAndAccumulatedDepreciationLineItems",
+        "id": "srt_RealEstateAndAccumulatedDepreciationLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate and Accumulated Depreciation [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "RealEstateAndAccumulatedDepreciationLineItems",
+          "to": "RealEstateAndAccumulatedDepreciationAmountOfEncumbrances",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationLineItems",
+          "to": "RealEstateAndAccumulatedDepreciationDateOfConstruction1",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationLineItems",
+          "to": "RealEstateAndAccumulatedDepreciationDateAcquired1",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationLineItems",
+          "to": "SECScheduleIIIRealEstateNumberOfUnits",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "RealEstateAndAccumulatedDepreciationLineItems",
+          "to": "RealEstateAndAccumulatedDepreciationByPropertyTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationLineItems",
+          "to": "RealEstateAndAccumulatedDepreciationAmountOfEncumbrances",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationLineItems",
+          "to": "RealEstateAndAccumulatedDepreciationDateOfConstruction1",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationLineItems",
+          "to": "RealEstateAndAccumulatedDepreciationDateAcquired1",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationLineItems",
+          "to": "SECScheduleIIIRealEstateNumberOfUnits",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        }
+      ]
+    },
+    "RealEstateAndAccumulatedDepreciationOtherRequiredDisclosuresAbstract": {
+      "element": {
+        "name": "RealEstateAndAccumulatedDepreciationOtherRequiredDisclosuresAbstract",
+        "id": "srt_RealEstateAndAccumulatedDepreciationOtherRequiredDisclosuresAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate, and Accumulated Depreciation, Other Disclosure [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "RealEstateAndAccumulatedDepreciationOtherRequiredDisclosuresAbstract",
+          "to": "RealEstateFederalIncomeTaxBasis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationOtherRequiredDisclosuresAbstract",
+          "to": "RealEstateOtherDisclosures",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationOtherRequiredDisclosuresAbstract",
+          "to": "SECScheduleIIIRealEstateTransactionsWithAffiliatesDisclosure",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationOtherRequiredDisclosuresAbstract",
+          "to": "RealEstateWriteDownOrReserveTable",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateAndAccumulatedDepreciationDisclosureAbstract": {
+      "element": {
+        "name": "RealEstateAndAccumulatedDepreciationDisclosureAbstract",
+        "id": "srt_RealEstateAndAccumulatedDepreciationDisclosureAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate and Accumulated Depreciation Disclosure [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "RealEstateAndAccumulatedDepreciationDisclosureAbstract",
+          "to": "RealEstateAndAccumulatedDepreciationDisclosureTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateAndAccumulatedDepreciationDateAcquired1": {
+      "element": {
+        "name": "RealEstateAndAccumulatedDepreciationDateAcquired1",
+        "id": "srt_RealEstateAndAccumulatedDepreciationDateAcquired1",
+        "type": "xbrli:dateItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate and Accumulated Depreciation, Date Acquired"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateAndAccumulatedDepreciationDateOfConstruction1": {
+      "element": {
+        "name": "RealEstateAndAccumulatedDepreciationDateOfConstruction1",
+        "id": "srt_RealEstateAndAccumulatedDepreciationDateOfConstruction1",
+        "type": "xbrli:dateItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate and Accumulated Depreciation, Date of Construction"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PreviouslyEstimatedDevelopmentCostsIncurred": {
+      "element": {
+        "name": "PreviouslyEstimatedDevelopmentCostsIncurred",
+        "id": "srt_PreviouslyEstimatedDevelopmentCostsIncurred",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Previously Estimated Development Cost Incurred"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

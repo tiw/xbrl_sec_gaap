@@ -1,0 +1,107 @@
+{
+  "theme": "tax",
+  "taxonomy": "srt-2025",
+  "concept_count": 4,
+  "concepts": {
+    "DescriptionOfSignificantProvisionsOfLongTermObligationsOfParentCompany": {
+      "element": {
+        "name": "DescriptionOfSignificantProvisionsOfLongTermObligationsOfParentCompany",
+        "id": "srt_DescriptionOfSignificantProvisionsOfLongTermObligationsOfParentCompany",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Description of Significant Provisions of Long-Term Obligations of Registrant"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "CreditRatingAMBestAxis": {
+      "element": {
+        "name": "CreditRatingAMBestAxis",
+        "id": "srt_CreditRatingAMBestAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Credit Rating, AM Best [Axis]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RestatementAxis": {
+      "element": {
+        "name": "RestatementAxis",
+        "id": "srt_RestatementAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Revision of Prior Period [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 11",
+            "Section": "M",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "TaxonomyVersion": {
+      "element": {
+        "name": "TaxonomyVersion",
+        "id": "cn-part_TaxonomyVersion",
+        "type": "xs:gYear",
+        "abstract": false,
+        "nillable": false,
+        "substitution_group": "link:part",
+        "period_type": "",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {},
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

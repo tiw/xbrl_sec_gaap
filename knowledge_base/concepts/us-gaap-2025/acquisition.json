@@ -1,0 +1,382 @@
+{
+  "theme": "acquisition",
+  "taxonomy": "us-gaap-2025",
+  "concept_count": 13,
+  "concepts": {
+    "AccrualForEnvironmentalLossContingenciesIncreaseDecreaseForAcquisitionsAndDivestitures": {
+      "element": {
+        "name": "AccrualForEnvironmentalLossContingenciesIncreaseDecreaseForAcquisitionsAndDivestitures",
+        "id": "us-gaap_AccrualForEnvironmentalLossContingenciesIncreaseDecreaseForAcquisitionsAndDivestitures",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "Accrual for Environmental Loss Contingencies, Increase (Decrease) for Acquisitions and Divestitures"
+        },
+        "references": [
+          {},
+          {
+            "Name": "Accounting Standards Codification",
+            "Section": "S99",
+            "Paragraph": "1",
+            "Subparagraph": "(SAB Topic 5.Y.Q1)",
+            "Publisher": "FASB"
+          },
+          {},
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "AcquisitionOfContentRightsInExchangeForFutureServicesMember": {
+      "element": {
+        "name": "AcquisitionOfContentRightsInExchangeForFutureServicesMember",
+        "id": "us-gaap_AcquisitionOfContentRightsInExchangeForFutureServicesMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "Acquisition of Content Rights in Exchange for Future Services [Member]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PaymentsForProceedsFromPreviousAcquisition": {
+      "element": {
+        "name": "PaymentsForProceedsFromPreviousAcquisition",
+        "id": "us-gaap_PaymentsForProceedsFromPreviousAcquisition",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Payments for (Proceeds from) Previous Acquisition, Total"
+        },
+        "references": [
+          {},
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PaymentsForProceedsFromDepositsOnRealEstateAcquisitions": {
+      "element": {
+        "name": "PaymentsForProceedsFromDepositsOnRealEstateAcquisitions",
+        "id": "us-gaap_PaymentsForProceedsFromDepositsOnRealEstateAcquisitions",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "Payments for (Proceeds from) Deposits on Real Estate Acquisitions"
+        },
+        "references": [
+          {},
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateOtherAcquisitions": {
+      "element": {
+        "name": "RealEstateOtherAcquisitions",
+        "id": "us-gaap_RealEstateOtherAcquisitions",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate, Other Acquisition"
+        },
+        "references": [
+          {},
+          {
+            "Name": "Accounting Standards Codification",
+            "Section": "S99",
+            "Paragraph": "1",
+            "Subparagraph": "(SX 210.12-28(Column E)(Footnote 4))",
+            "Publisher": "FASB"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateAcquisitionsThroughForeclosures": {
+      "element": {
+        "name": "RealEstateAcquisitionsThroughForeclosures",
+        "id": "us-gaap_RealEstateAcquisitionsThroughForeclosures",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate, Acquisition Through Foreclosure"
+        },
+        "references": [
+          {},
+          {
+            "Name": "Accounting Standards Codification",
+            "Section": "S99",
+            "Paragraph": "1",
+            "Subparagraph": "(SX 210.12-28(Column E)(Footnote 4))",
+            "Publisher": "FASB"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PaymentsForDepositsOnRealEstateAcquisitions": {
+      "element": {
+        "name": "PaymentsForDepositsOnRealEstateAcquisitions",
+        "id": "us-gaap_PaymentsForDepositsOnRealEstateAcquisitions",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "Payments for Deposits on Real Estate Acquisitions"
+        },
+        "references": [
+          {},
+          {
+            "Name": "Accounting Standards Codification",
+            "Section": "45",
+            "Paragraph": "13",
+            "Subparagraph": "(c)",
+            "Publisher": "FASB"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PaymentsForProceedsFromPreviousAcquisitionAbstract": {
+      "element": {
+        "name": "PaymentsForProceedsFromPreviousAcquisitionAbstract",
+        "id": "us-gaap_PaymentsForProceedsFromPreviousAcquisitionAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "Payments for (Proceeds from) Previous Acquisition [Abstract]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PaymentsForPreviousAcquisition": {
+      "element": {
+        "name": "PaymentsForPreviousAcquisition",
+        "id": "us-gaap_PaymentsForPreviousAcquisition",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "Payments for Previous Acquisition"
+        },
+        "references": [
+          {},
+          {
+            "Name": "Accounting Standards Codification",
+            "Section": "45",
+            "Paragraph": "13",
+            "Publisher": "FASB"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ProceedsFromPreviousAcquisition": {
+      "element": {
+        "name": "ProceedsFromPreviousAcquisition",
+        "id": "us-gaap_ProceedsFromPreviousAcquisition",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "Proceeds from Previous Acquisition"
+        },
+        "references": [
+          {},
+          {
+            "Name": "Accounting Standards Codification",
+            "Section": "45",
+            "Paragraph": "12",
+            "Publisher": "FASB"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateOwnedAmountOfLossAtAcquisition1": {
+      "element": {
+        "name": "RealEstateOwnedAmountOfLossAtAcquisition1",
+        "id": "us-gaap_RealEstateOwnedAmountOfLossAtAcquisition1",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "Real Estate Owned, Amount of Loss at Acquisition"
+        },
+        "references": [
+          {},
+          {
+            "Name": "Accounting Standards Codification",
+            "Section": "S99",
+            "Paragraph": "1",
+            "Subparagraph": "(SX 210.9-03(10)(4))",
+            "Publisher": "FASB"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FinancingReceivablePurchasedWithCreditDeteriorationAllowanceForCreditLossAtAcquisitionDate": {
+      "element": {
+        "name": "FinancingReceivablePurchasedWithCreditDeteriorationAllowanceForCreditLossAtAcquisitionDate",
+        "id": "us-gaap_FinancingReceivablePurchasedWithCreditDeteriorationAllowanceForCreditLossAtAcquisitionDate",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "Financing Receivable, Purchased with Credit Deterioration, Allowance for Credit Loss at Acquisition Date"
+        },
+        "references": [
+          {},
+          {
+            "Name": "Accounting Standards Codification",
+            "Section": "50",
+            "Paragraph": "19",
+            "Subparagraph": "(b)",
+            "Publisher": "FASB"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FinancingReceivableExcludingAccruedInterestPurchasedWithCreditDeteriorationAllowanceForCreditLossAtAcquisitionDate": {
+      "element": {
+        "name": "FinancingReceivableExcludingAccruedInterestPurchasedWithCreditDeteriorationAllowanceForCreditLossAtAcquisitionDate",
+        "id": "us-gaap_FinancingReceivableExcludingAccruedInterestPurchasedWithCreditDeteriorationAllowanceForCreditLossAtAcquisitionDate",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/us-gaap/2025",
+        "description": "",
+        "labels": {
+          "label": "Financing Receivable, Excluding Accrued Interest, Purchased with Credit Deterioration, Allowance for Credit Loss at Acquisition Date"
+        },
+        "references": [
+          {},
+          {
+            "Name": "Accounting Standards Codification",
+            "Section": "50",
+            "Paragraph": "13",
+            "Subparagraph": "(c)",
+            "Publisher": "FASB"
+          },
+          {
+            "Name": "Accounting Standards Codification",
+            "Section": "50",
+            "Paragraph": "19",
+            "Subparagraph": "(b)",
+            "Publisher": "FASB"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

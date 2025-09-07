@@ -1,0 +1,1520 @@
+{
+  "theme": "cash",
+  "taxonomy": "srt-2025",
+  "concept_count": 31,
+  "concepts": {
+    "SignificantEconomicInterestInStandardizedMeasureOfDiscountedFutureNetCashFlowsAttributableToConsolidatedSubsidiaryIesWithSignificantMinorityInterests": {
+      "element": {
+        "name": "SignificantEconomicInterestInStandardizedMeasureOfDiscountedFutureNetCashFlowsAttributableToConsolidatedSubsidiaryIesWithSignificantMinorityInterests",
+        "id": "srt_SignificantEconomicInterestInStandardizedMeasureOfDiscountedFutureNetCashFlowsAttributableToConsolidatedSubsidiaryIesWithSignificantMinorityInterests",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Attributable to Consolidated Subsidiary with Noncontrolling Interest, Description"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems": {
+      "element": {
+        "name": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+        "id": "srt_DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+          "to": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+          "to": "SignificantEconomicInterestInStandardizedMeasureOfDiscountedFutureNetCashFlowsAttributableToConsolidatedSubsidiaryIesWithSignificantMinorityInterests",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowConsolidatedSubsidiaryWithNoncontrollingInterest",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowConsolidatedSubsidiaryWithNoncontrollingInterestAmount",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+          "to": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+          "to": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+          "to": "SignificantEconomicInterestInStandardizedMeasureOfDiscountedFutureNetCashFlowsAttributableToConsolidatedSubsidiaryIesWithSignificantMinorityInterests",
+          "order": 12.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowConsolidatedSubsidiaryWithNoncontrollingInterest",
+          "order": 13.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowConsolidatedSubsidiaryWithNoncontrollingInterestAmount",
+          "order": 14.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        }
+      ]
+    },
+    "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable": {
+      "element": {
+        "name": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable",
+        "id": "srt_DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow [Table]"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable",
+          "to": "StatementGeographicalAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable",
+          "to": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesLineItems",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable",
+          "to": "StatementGeographicalAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        }
+      ]
+    },
+    "IncreaseDecreaseInFutureIncomeTaxExpenseEstimatesOnFutureCashFlowsRelatedToProvedOilAndGasReserves": {
+      "element": {
+        "name": "IncreaseDecreaseInFutureIncomeTaxExpenseEstimatesOnFutureCashFlowsRelatedToProvedOilAndGasReserves",
+        "id": "srt_IncreaseDecreaseInFutureIncomeTaxExpenseEstimatesOnFutureCashFlowsRelatedToProvedOilAndGasReserves",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Future Income Tax Expense (Benefit)"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease": {
+      "element": {
+        "name": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+        "id": "srt_StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Period Increase (Decrease), Total"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "to": "NetIncreaseDecreaseInSalesAndTransferPricesAndProductionCosts",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "to": "IncreaseDecreaseInEstimatedFutureDevelopmentCosts",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "to": "SalesAndTransfersOfOilAndGasProducedNetOfProductionCosts",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": -1.0
+        },
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "to": "ExtensionsDiscoveriesAdditionsAndImprovedRecoveryLessRelatedCosts",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchase",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "to": "PreviouslyEstimatedDevelopmentCostsIncurred",
+          "order": 60.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "to": "RevisionsOfPreviousQuantityEstimates",
+          "order": 70.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAccretionOfDiscount",
+          "order": 80.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "to": "IncreaseDecreaseInFutureIncomeTaxExpenseEstimatesOnFutureCashFlowsRelatedToProvedOilAndGasReserves",
+          "order": 90.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesOther",
+          "order": 100.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        }
+      ],
+      "definition_relationships": []
+    },
+    "PrincipalSourcesOfChangeInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAbstract": {
+      "element": {
+        "name": "PrincipalSourcesOfChangeInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAbstract",
+        "id": "srt_PrincipalSourcesOfChangeInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Change in Standardized Measure, Discounted Future Net Cash Flow [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "PrincipalSourcesOfChangeInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAbstract",
+          "to": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "PrincipalSourcesOfChangeInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAbstract",
+          "to": "AdditionalInformationNecessaryToPreventDisclosureOfDiscountsFutureNetCashFlowsFromBeingMisleading",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "PrincipalSourcesOfChangeInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAbstract",
+          "to": "OilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "PrincipalSourcesOfChangeInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAbstract",
+          "to": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "PrincipalSourcesOfChangeInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAbstract",
+          "to": "AdditionalInformationNecessaryToPreventDisclosureOfDiscountsFutureNetCashFlowsFromBeingMisleading",
+          "order": 17.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        }
+      ]
+    },
+    "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward": {
+      "element": {
+        "name": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+        "id": "srt_IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow [Roll Forward]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReserves",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "NetIncreaseDecreaseInSalesAndTransferPricesAndProductionCosts",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "IncreaseDecreaseInEstimatedFutureDevelopmentCosts",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "SalesAndTransfersOfOilAndGasProducedNetOfProductionCosts",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "ExtensionsDiscoveriesAdditionsAndImprovedRecoveryLessRelatedCosts",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract",
+          "order": 60.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "PreviouslyEstimatedDevelopmentCostsIncurred",
+          "order": 70.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "RevisionsOfPreviousQuantityEstimates",
+          "order": 80.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAccretionOfDiscount",
+          "order": 90.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "IncreaseDecreaseInFutureIncomeTaxExpenseEstimatesOnFutureCashFlowsRelatedToProvedOilAndGasReserves",
+          "order": 100.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesOther",
+          "order": 110.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "order": 120.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReserves",
+          "order": 130.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReserves",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "NetIncreaseDecreaseInSalesAndTransferPricesAndProductionCosts",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "IncreaseDecreaseInEstimatedFutureDevelopmentCosts",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "SalesAndTransfersOfOilAndGasProducedNetOfProductionCosts",
+          "order": 5.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "ExtensionsDiscoveriesAdditionsAndImprovedRecoveryLessRelatedCosts",
+          "order": 6.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract",
+          "order": 7.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "PreviouslyEstimatedDevelopmentCostsIncurred",
+          "order": 11.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "RevisionsOfPreviousQuantityEstimates",
+          "order": 12.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAccretionOfDiscount",
+          "order": 13.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "IncreaseDecreaseInFutureIncomeTaxExpenseEstimatesOnFutureCashFlowsRelatedToProvedOilAndGasReserves",
+          "order": 14.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesOther",
+          "order": 15.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "IncreaseDecreaseInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesRollForward",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesPeriodIncreaseDecrease",
+          "order": 16.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        }
+      ]
+    },
+    "StandardizedMeasureOfDiscountedFutureCashFlowsRelatingToProvedReservesDisclosureTextBlock": {
+      "element": {
+        "name": "StandardizedMeasureOfDiscountedFutureCashFlowsRelatingToProvedReservesDisclosureTextBlock",
+        "id": "srt_StandardizedMeasureOfDiscountedFutureCashFlowsRelatingToProvedReservesDisclosureTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureCashFlowsRelatingToProvedReservesDisclosureTextBlock",
+          "to": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract": {
+      "element": {
+        "name": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+        "id": "srt_DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Future Net Cash Flow, before Discount [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesCashInflows",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesIncomeTaxExpense",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesNetCashFlows",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesCashInflows",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesIncomeTaxExpense",
+          "order": 8.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesNetCashFlows",
+          "order": 9.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        }
+      ]
+    },
+    "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract": {
+      "element": {
+        "name": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract",
+        "id": "srt_DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Future Net Cash Flow, after Discount [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract",
+          "to": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesTenPercentAnnualDiscountForEstimatedTimingOfCashFlows",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReserves",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract",
+          "to": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesFutureNetCashFlowsAbstract",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesTenPercentAnnualDiscountForEstimatedTimingOfCashFlows",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "DiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesStandardizedMeasureAbstract",
+          "to": "StandardizedMeasureOfDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReserves",
+          "order": 11.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        }
+      ]
+    },
+    "AdditionalInformationNecessaryToPreventDisclosureOfDiscountsFutureNetCashFlowsFromBeingMisleading": {
+      "element": {
+        "name": "AdditionalInformationNecessaryToPreventDisclosureOfDiscountsFutureNetCashFlowsFromBeingMisleading",
+        "id": "srt_AdditionalInformationNecessaryToPreventDisclosureOfDiscountsFutureNetCashFlowsFromBeingMisleading",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Additional Information, Description"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesOther": {
+      "element": {
+        "name": "StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesOther",
+        "id": "srt_StandardizedMeasureOfDiscountedFutureNetCashFlowOfProvedOilAndGasReservesOther",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Other"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "StandardizedMeasureOfDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReserves": {
+      "element": {
+        "name": "StandardizedMeasureOfDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReserves",
+        "id": "srt_StandardizedMeasureOfDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReserves",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Future Net Cash Flow, after Discount, Total"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReserves",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesNetCashFlows",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "StandardizedMeasureOfDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReserves",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesTenPercentAnnualDiscountForEstimatedTimingOfCashFlows",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": -1.0
+        }
+      ],
+      "definition_relationships": []
+    },
+    "ScheduleOfChangesInStandardizedMeasureOfDiscountedFutureNetCashFlowsTableTextBlock": {
+      "element": {
+        "name": "ScheduleOfChangesInStandardizedMeasureOfDiscountedFutureNetCashFlowsTableTextBlock",
+        "id": "srt_ScheduleOfChangesInStandardizedMeasureOfDiscountedFutureNetCashFlowsTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Change in Standardized Measure, Discounted Future Net Cash Flow [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfChangesInStandardizedMeasureOfDiscountedFutureNetCashFlowsTableTextBlock",
+          "to": "OilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfCondensedCashFlowStatementTableTextBlock": {
+      "element": {
+        "name": "ScheduleOfCondensedCashFlowStatementTableTextBlock",
+        "id": "srt_ScheduleOfCondensedCashFlowStatementTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Cash Flow Statement [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfCondensedCashFlowStatementTableTextBlock",
+          "to": "CondensedCashFlowStatementTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "CondensedCashFlowStatementsCaptionsLineItems": {
+      "element": {
+        "name": "CondensedCashFlowStatementsCaptionsLineItems",
+        "id": "srt_CondensedCashFlowStatementsCaptionsLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Cash Flow Statements, Captions [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "CondensedCashFlowStatementsCaptionsLineItems",
+          "to": "CondensedCashFlowStatementTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedCashFlowStatementTable"
+        }
+      ]
+    },
+    "CondensedCashFlowStatementTable": {
+      "element": {
+        "name": "CondensedCashFlowStatementTable",
+        "id": "srt_CondensedCashFlowStatementTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Cash Flow Statement [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "CondensedCashFlowStatementTable",
+          "to": "LegalEntityAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedCashFlowStatementTable",
+          "to": "ConsolidatedEntitiesAxis",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedCashFlowStatementTable",
+          "to": "ConsolidationItemsAxis",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedCashFlowStatementTable",
+          "to": "CondensedCashFlowStatementsCaptionsLineItems",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "CondensedCashFlowStatementTable",
+          "to": "LegalEntityAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedCashFlowStatementTable"
+        },
+        {
+          "from": "CondensedCashFlowStatementTable",
+          "to": "ConsolidatedEntitiesAxis",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedCashFlowStatementTable"
+        },
+        {
+          "from": "CondensedCashFlowStatementTable",
+          "to": "ConsolidationItemsAxis",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedCashFlowStatementTable"
+        }
+      ]
+    },
+    "FutureNetCashFlowsRelatingToProvedOilAndGasReservesCashInflows": {
+      "element": {
+        "name": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesCashInflows",
+        "id": "srt_FutureNetCashFlowsRelatingToProvedOilAndGasReservesCashInflows",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Future Cash Inflow"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FutureNetCashFlowsRelatingToProvedOilAndGasReservesDevelopmentCosts": {
+      "element": {
+        "name": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesDevelopmentCosts",
+        "id": "srt_FutureNetCashFlowsRelatingToProvedOilAndGasReservesDevelopmentCosts",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Development Cost"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FutureNetCashFlowsRelatingToProvedOilAndGasReservesProductionCosts": {
+      "element": {
+        "name": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesProductionCosts",
+        "id": "srt_FutureNetCashFlowsRelatingToProvedOilAndGasReservesProductionCosts",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Production Cost"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FutureNetCashFlowsRelatingToProvedOilAndGasReservesIncomeTaxExpense": {
+      "element": {
+        "name": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesIncomeTaxExpense",
+        "id": "srt_FutureNetCashFlowsRelatingToProvedOilAndGasReservesIncomeTaxExpense",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Income Tax Expense"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FutureNetCashFlowsRelatingToProvedOilAndGasReservesNetCashFlows": {
+      "element": {
+        "name": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesNetCashFlows",
+        "id": "srt_FutureNetCashFlowsRelatingToProvedOilAndGasReservesNetCashFlows",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Future Net Cash Flow, before Discount, Total"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [
+        {
+          "from": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesNetCashFlows",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesCashInflows",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesNetCashFlows",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCosts",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": -1.0
+        },
+        {
+          "from": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesNetCashFlows",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesIncomeTaxExpense",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": -1.0
+        }
+      ],
+      "definition_relationships": []
+    },
+    "FutureNetCashFlowsRelatingToProvedOilAndGasReservesTenPercentAnnualDiscountForEstimatedTimingOfCashFlows": {
+      "element": {
+        "name": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesTenPercentAnnualDiscountForEstimatedTimingOfCashFlows",
+        "id": "srt_FutureNetCashFlowsRelatingToProvedOilAndGasReservesTenPercentAnnualDiscountForEstimatedTimingOfCashFlows",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Discount"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "StandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAccretionOfDiscount": {
+      "element": {
+        "name": "StandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAccretionOfDiscount",
+        "id": "srt_StandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAccretionOfDiscount",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Accretion of Discount"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract": {
+      "element": {
+        "name": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract",
+        "id": "srt_OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Mineral in Place, Purchase (Sale) [Abstract]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract",
+          "to": "IncreaseDueToPurchasesOfMineralsInPlace",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract",
+          "to": "DecreaseDueToSalesOfMineralsInPlace",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchase",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract",
+          "to": "IncreaseDueToPurchasesOfMineralsInPlace",
+          "order": 8.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract",
+          "to": "DecreaseDueToSalesOfMineralsInPlace",
+          "order": 9.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        },
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchaseAbstract",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchase",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable"
+        }
+      ]
+    },
+    "OilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable": {
+      "element": {
+        "name": "OilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable",
+        "id": "srt_OilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Change in Standardized Measure, Discounted Future Net Cash Flow [Table]"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "OilAndGasChangeInStandardizedMeasureDiscountedFutureNetCashFlowTable",
+          "to": "PrincipalSourcesOfChangeInStandardizedMeasureOfDiscountedFutureNetCashFlowRelatingToProvedOilAndGasReservesAbstract",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract": {
+      "element": {
+        "name": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract",
+        "id": "srt_OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Development and Production Costs [Abstract]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesDevelopmentCosts",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesProductionCosts",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCosts",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesDevelopmentCosts",
+          "order": 5.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesProductionCosts",
+          "order": 6.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCostsAbstract",
+          "to": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCosts",
+          "order": 7.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        }
+      ]
+    },
+    "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowConsolidatedSubsidiaryWithNoncontrollingInterestAmount": {
+      "element": {
+        "name": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowConsolidatedSubsidiaryWithNoncontrollingInterestAmount",
+        "id": "srt_OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowConsolidatedSubsidiaryWithNoncontrollingInterestAmount",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Consolidated Subsidiary with Noncontrolling Interest, Amount"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchase": {
+      "element": {
+        "name": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchase",
+        "id": "srt_OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchase",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Mineral in Place, Purchase (Sale), Total"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchase",
+          "to": "IncreaseDueToPurchasesOfMineralsInPlace",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowMineralInPlaceSalePurchase",
+          "to": "DecreaseDueToSalesOfMineralsInPlace",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": -1.0
+        }
+      ],
+      "definition_relationships": []
+    },
+    "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowConsolidatedSubsidiaryWithNoncontrollingInterest": {
+      "element": {
+        "name": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowConsolidatedSubsidiaryWithNoncontrollingInterest",
+        "id": "srt_OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowConsolidatedSubsidiaryWithNoncontrollingInterest",
+        "type": "xbrli:booleanItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Consolidated Subsidiary with Noncontrolling Interest [true false]"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCosts": {
+      "element": {
+        "name": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCosts",
+        "id": "srt_OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCosts",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Development and Production Costs, Total"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCosts",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesDevelopmentCosts",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "OilAndGasStandardizedMeasureDiscountedFutureNetCashFlowDevelopmentAndProductionCosts",
+          "to": "FutureNetCashFlowsRelatingToProvedOilAndGasReservesProductionCosts",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        }
+      ],
+      "definition_relationships": []
+    }
+  }
+}

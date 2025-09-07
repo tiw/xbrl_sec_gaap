@@ -1,0 +1,69 @@
+{
+  "theme": "acquisition",
+  "taxonomy": "srt-2025",
+  "concept_count": 2,
+  "concepts": {
+    "GuarantorAndIssuerPreacquisitionSummarizedFinancialInformation": {
+      "element": {
+        "name": "GuarantorAndIssuerPreacquisitionSummarizedFinancialInformation",
+        "id": "srt_GuarantorAndIssuerPreacquisitionSummarizedFinancialInformation",
+        "type": "xbrli:booleanItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Guarantor and Issuer, Preacquisition Summarized Financial Information [true false]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(5)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "AffiliateGroupPreacquisitionSummarizedFinancialInformation": {
+      "element": {
+        "name": "AffiliateGroupPreacquisitionSummarizedFinancialInformation",
+        "id": "srt_AffiliateGroupPreacquisitionSummarizedFinancialInformation",
+        "type": "xbrli:booleanItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Affiliate Group, Preacquisition Summarized Financial Information [true false]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "02",
+            "Paragraph": "a",
+            "Subparagraph": "(5)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

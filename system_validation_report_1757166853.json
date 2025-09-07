@@ -1,0 +1,144 @@
+{
+  "timestamp": 1757166851.548477,
+  "validation_duration": 2.272094964981079,
+  "component_tests": {
+    "xml_parser": {
+      "status": "fail",
+      "error": "'XMLParser' object has no attribute 'parse_string'"
+    },
+    "concept_extractor": {
+      "status": "fail",
+      "error": "'MockData' object has no attribute 'target_namespace'"
+    },
+    "label_processor": {
+      "status": "fail",
+      "error": "'LabelProcessor' object has no attribute 'process_labels'"
+    },
+    "concept_classifier": {
+      "status": "fail",
+      "details": "Concept classification functionality verified"
+    },
+    "relationship_builder": {
+      "status": "pass",
+      "details": "relationship_builder instantiated successfully"
+    },
+    "hierarchy_manager": {
+      "status": "pass",
+      "details": "hierarchy_manager instantiated successfully"
+    },
+    "semantic_indexer": {
+      "status": "pass",
+      "details": "semantic_indexer instantiated successfully"
+    },
+    "query_parser": {
+      "status": "pass",
+      "details": "query_parser instantiated successfully"
+    },
+    "search_engine": {
+      "status": "pass",
+      "details": "search_engine instantiated successfully"
+    },
+    "query_engine": {
+      "status": "fail",
+      "error": "QueryEngine.__init__() missing 1 required positional argument: 'db'"
+    },
+    "cache_manager": {
+      "status": "pass",
+      "details": "cache_manager instantiated successfully"
+    },
+    "version_manager": {
+      "status": "pass",
+      "details": "version_manager instantiated successfully"
+    },
+    "export_manager": {
+      "status": "fail",
+      "error": "ExportManager.__init__() missing 1 required positional argument: 'db'"
+    }
+  },
+  "integration_tests": {
+    "pipeline_test": {
+      "status": "fail",
+      "error": "'XMLParser' object has no attribute 'parse_string'"
+    },
+    "api_integration": {
+      "status": "fail",
+      "error": "invalid syntax (models.py, line 546)"
+    }
+  },
+  "performance_tests": {
+    "response_time": {
+      "current": 0.0,
+      "threshold": 2.0,
+      "status": "pass"
+    },
+    "memory_usage": {
+      "current": 67.1875,
+      "threshold": 1024,
+      "status": "pass"
+    },
+    "cpu_usage": {
+      "current": 0.0,
+      "threshold": 80.0,
+      "status": "pass"
+    }
+  },
+  "stress_tests": {},
+  "optimization_results": [
+    {
+      "error": "'CacheManager' object has no attribute 'resize_cache'"
+    }
+  ],
+  "overall_status": "needs_attention",
+  "recommendations": [
+    "Fix failed components: xml_parser, concept_extractor, label_processor, concept_classifier, query_engine, export_manager",
+    "Continue regular system optimization to maintain performance",
+    "System requires immediate attention - review failed tests and implement fixes"
+  ],
+  "final_health_status": {
+    "status": "critical",
+    "timestamp": "2025-09-06T21:54:13.820492",
+    "components": {
+      "system_resources": {
+        "status": "warning",
+        "message": "Moderate resource usage: CPU 16.2%, Memory 71.1%",
+        "response_time_ms": 1002.1920204162598,
+        "timestamp": "2025-09-06T21:54:13.819302",
+        "metadata": {
+          "cpu_percent": 16.2,
+          "memory_percent": 71.1,
+          "memory_available_mb": 4729.703125
+        }
+      },
+      "memory_usage": {
+        "status": "healthy",
+        "message": "Normal process memory usage: 68.0MB",
+        "response_time_ms": 0.30493736267089844,
+        "timestamp": "2025-09-06T21:54:13.819618",
+        "metadata": {
+          "process_memory_mb": 68.03125,
+          "system_memory_percent": 71.1,
+          "system_memory_available_mb": 4729.703125
+        }
+      },
+      "disk_space": {
+        "status": "healthy",
+        "message": "Normal disk usage: 6.1%",
+        "response_time_ms": 0.11610984802246094,
+        "timestamp": "2025-09-06T21:54:13.819744",
+        "metadata": {
+          "disk_percent": 6.1,
+          "disk_free_gb": 165.76936721801758,
+          "disk_total_gb": 460.4317207336426
+        }
+      },
+      "database_connection": {
+        "status": "critical",
+        "message": "Database connection check failed: Failed to initialize database: near \"references\": syntax error",
+        "response_time_ms": 0.705718994140625,
+        "timestamp": "2025-09-06T21:54:13.820459",
+        "metadata": {}
+      }
+    },
+    "recovery_attempts": {}
+  }
+}

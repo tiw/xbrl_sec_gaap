@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "taxonomy-knowledge-base": {
+      "command": "python3",
+      "args": [
+        "/Users/tingwang/work/xbrl_sec_gaap/fastmcp-taxonomy-wrapper/server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/tingwang/work/xbrl_sec_gaap:/Users/tingwang/work/xbrl_sec_gaap/fastmcp-taxonomy-wrapper"
+      },
+      "description": "XBRL Taxonomy Knowledge Base - Direct access to GAAP and SEC financial concepts with natural language search and relationship mapping"
+    }
+  }
+}

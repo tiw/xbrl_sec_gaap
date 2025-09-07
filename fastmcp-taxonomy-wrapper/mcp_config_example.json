@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "taxonomy-kb": {
+      "command": "fastmcp",
+      "args": ["run", "server.py"],
+      "cwd": "/path/to/fastmcp-taxonomy-wrapper",
+      "env": {
+        "TAXONOMY_API_URL": "http://localhost:8000",
+        "MCP_LOG_LEVEL": "INFO"
+      }
+    }
+  }
+}

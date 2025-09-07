@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "taxonomy-gaap-sec": {
+      "command": "python3",
+      "args": [
+        "/Users/tingwang/work/xbrl_sec_gaap/fastmcp-taxonomy-wrapper/server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/tingwang/work/xbrl_sec_gaap:/Users/tingwang/work/xbrl_sec_gaap/fastmcp-taxonomy-wrapper",
+        "LOG_LEVEL": "INFO"
+      },
+      "description": "GAAP & SEC Taxonomy Server - Complete financial concept database with 17,967 concepts, calculation validation, and semantic search capabilities"
+    }
+  }
+}

@@ -1,0 +1,937 @@
+{
+  "theme": "segment",
+  "taxonomy": "srt-2025",
+  "concept_count": 7,
+  "concepts": {
+    "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems": {
+      "element": {
+        "name": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems",
+        "id": "srt_ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-17, Insurance Companies, Reinsurance [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column A",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems",
+          "to": "LifeInsuranceInForceNetAbstract",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17Reinsurance"
+        },
+        {
+          "from": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems",
+          "to": "LifeInsuranceInForcePercentageAssumedToNet",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17Reinsurance"
+        },
+        {
+          "from": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems",
+          "to": "SecSchedule1217InsuranceCompaniesReinsuranceAndCoinsuranceIncomeNettedAgainstPremiumCeded",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17Reinsurance"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems",
+          "to": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17ReinsuranceReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable"
+        },
+        {
+          "from": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems",
+          "to": "LifeInsuranceInForceNetAbstract",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17ReinsuranceReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable"
+        },
+        {
+          "from": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems",
+          "to": "LifeInsuranceInForcePercentageAssumedToNet",
+          "order": 6.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17ReinsuranceReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable"
+        },
+        {
+          "from": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems",
+          "to": "SecSchedule1217InsuranceCompaniesReinsuranceAndCoinsuranceIncomeNettedAgainstPremiumCeded",
+          "order": 7.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17ReinsuranceReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable"
+        }
+      ]
+    },
+    "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable": {
+      "element": {
+        "name": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable",
+        "id": "srt_ReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-17, Insurance Companies, Reinsurance [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column A",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable",
+          "to": "ProductOrServiceAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17Reinsurance"
+        },
+        {
+          "from": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable",
+          "to": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentLineItems",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17Reinsurance"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable",
+          "to": "ProductOrServiceAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17ReinsuranceReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable"
+        }
+      ]
+    },
+    "SupplementaryInsuranceInformationBySegmentLineItems": {
+      "element": {
+        "name": "SupplementaryInsuranceInformationBySegmentLineItems",
+        "id": "srt_SupplementaryInsuranceInformationBySegmentLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-16, Insurance Companies, Supplementary Insurance Information [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column K",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column J",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column A",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "SupplementaryInsuranceInformationBySegmentLineItems",
+          "to": "SupplementaryInsuranceInformationBySegmentTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-16SupplementaryInsuranceInformationSupplementaryInsuranceInformationBySegmentTable"
+        }
+      ]
+    },
+    "SupplementaryInsuranceInformationBySegmentTable": {
+      "element": {
+        "name": "SupplementaryInsuranceInformationBySegmentTable",
+        "id": "srt_SupplementaryInsuranceInformationBySegmentTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-16, Insurance Companies, Supplementary Insurance Information [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column K",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column J",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column A",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "SupplementaryInsuranceInformationBySegmentTable",
+          "to": "SupplementaryInsuranceInformationBySegmentLineItems",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-16SupplementaryInsuranceInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SegmentGeographicalDomain": {
+      "element": {
+        "name": "SegmentGeographicalDomain",
+        "id": "srt_SegmentGeographicalDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Geographical [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "14",
+            "Paragraph": "Column F",
+            "Footnote": "7",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "12B",
+            "Paragraph": "Column C",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "12A",
+            "Paragraph": "Column C",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "12",
+            "Paragraph": "Column C",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          },
+          {},
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "StatementGeographicalAxis": {
+      "element": {
+        "name": "StatementGeographicalAxis",
+        "id": "srt_StatementGeographicalAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Geographical [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "14",
+            "Paragraph": "Column F",
+            "Footnote": "7",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "12B",
+            "Paragraph": "Column C",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "12A",
+            "Paragraph": "Column C",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "12",
+            "Paragraph": "Column C",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesProvedDevelopedAndUndevelopedOilAndGasReserveQuantitiesTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesProvedDevelopedAndUndevelopedOilAndGasReserveQuantitiesTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDiscountedFutureNetCashFlowsRelatingToProvedOilAndGasReservesTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesAverageSalesPriceAndProductionCostsPerUnitOfProductionTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesAverageSalesPriceAndProductionCostsPerUnitOfProductionTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesExploratoryWellsDrilledTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesExploratoryWellsDrilledTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDevelopmentWellsDrilledTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesDevelopmentWellsDrilledTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasInProcessActivitiesTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesOilAndGasInProcessActivitiesTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesProductiveWellsTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesProductiveWellsTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesGasAndOilAcreageTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesGasAndOilAcreageTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "StatementGeographicalAxis",
+          "to": "SegmentGeographicalDomain",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        }
+      ]
+    },
+    "ReportableGeographicalComponentsMember": {
+      "element": {
+        "name": "ReportableGeographicalComponentsMember",
+        "id": "srt_ReportableGeographicalComponentsMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Reportable Geographical Components [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

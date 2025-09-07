@@ -1,0 +1,94 @@
+{
+  "timestamp": 1757166816.465754,
+  "validation_duration": 0.26366186141967773,
+  "component_tests": {
+    "xml_parser": {
+      "status": "fail",
+      "error": "'XMLParser' object has no attribute 'parse_string'"
+    },
+    "concept_extractor": {
+      "status": "fail",
+      "error": "'MockData' object has no attribute 'target_namespace'"
+    },
+    "label_processor": {
+      "status": "fail",
+      "error": "'LabelProcessor' object has no attribute 'process_labels'"
+    },
+    "concept_classifier": {
+      "status": "fail",
+      "details": "Concept classification functionality verified"
+    },
+    "relationship_builder": {
+      "status": "pass",
+      "details": "relationship_builder instantiated successfully"
+    },
+    "hierarchy_manager": {
+      "status": "pass",
+      "details": "hierarchy_manager instantiated successfully"
+    },
+    "semantic_indexer": {
+      "status": "pass",
+      "details": "semantic_indexer instantiated successfully"
+    },
+    "query_parser": {
+      "status": "pass",
+      "details": "query_parser instantiated successfully"
+    },
+    "search_engine": {
+      "status": "pass",
+      "details": "search_engine instantiated successfully"
+    },
+    "query_engine": {
+      "status": "fail",
+      "error": "QueryEngine.__init__() missing 1 required positional argument: 'db'"
+    },
+    "cache_manager": {
+      "status": "pass",
+      "details": "cache_manager instantiated successfully"
+    },
+    "version_manager": {
+      "status": "pass",
+      "details": "version_manager instantiated successfully"
+    },
+    "export_manager": {
+      "status": "fail",
+      "error": "ExportManager.__init__() missing 1 required positional argument: 'db'"
+    }
+  },
+  "integration_tests": {
+    "pipeline_test": {
+      "status": "fail",
+      "error": "'XMLParser' object has no attribute 'parse_string'"
+    },
+    "api_integration": {
+      "status": "fail",
+      "error": "invalid syntax (models.py, line 546)"
+    }
+  },
+  "performance_tests": {
+    "response_time": {
+      "current": 0.0,
+      "threshold": 2.0,
+      "status": "pass"
+    },
+    "memory_usage": {
+      "current": 66.78125,
+      "threshold": 1024,
+      "status": "pass"
+    },
+    "cpu_usage": {
+      "current": 0.0,
+      "threshold": 80.0,
+      "status": "pass"
+    }
+  },
+  "stress_tests": {},
+  "optimization_results": [
+    {
+      "error": "'CacheManager' object has no attribute 'get_cache_stats'"
+    }
+  ],
+  "overall_status": "failed",
+  "recommendations": [],
+  "error": "'HealthChecker' object has no attribute 'check_system_health'"
+}

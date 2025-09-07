@@ -1,0 +1,2588 @@
+{
+  "theme": "liabilities",
+  "taxonomy": "srt-2025",
+  "concept_count": 56,
+  "concepts": {
+    "MortgageLoansOnRealEstateRenewedAndExtended": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateRenewedAndExtended",
+        "id": "srt_MortgageLoansOnRealEstateRenewedAndExtended",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Renewed and Extended, Description"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "6",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateReserves": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateReserves",
+        "id": "srt_MortgageLoansOnRealEstateReserves",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Reserve, Description"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "7",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateTransactionsWithAffiliates": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateTransactionsWithAffiliates",
+        "id": "srt_MortgageLoansOnRealEstateTransactionsWithAffiliates",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Transactions with Affiliates, Description"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "6",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DraftsPayable": {
+      "element": {
+        "name": "DraftsPayable",
+        "id": "srt_DraftsPayable",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Draft Payable"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankAdvancesBranchOfFHLBBankStateDomain": {
+      "element": {
+        "name": "FederalHomeLoanBankAdvancesBranchOfFHLBBankStateDomain",
+        "id": "srt_FederalHomeLoanBankAdvancesBranchOfFHLBBankStateDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank Branch [Domain]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankAdvancesBranchOfFHLBBankAxis": {
+      "element": {
+        "name": "FederalHomeLoanBankAdvancesBranchOfFHLBBankAxis",
+        "id": "srt_FederalHomeLoanBankAdvancesBranchOfFHLBBankAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank Branch [Axis]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateLoanCategoryDomain": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateLoanCategoryDomain",
+        "id": "srt_MortgageLoansOnRealEstateLoanCategoryDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Loan Category [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PayablesToBrokerDealersAndClearingOrganizations": {
+      "element": {
+        "name": "PayablesToBrokerDealersAndClearingOrganizations",
+        "id": "srt_PayablesToBrokerDealersAndClearingOrganizations",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Broker-Dealer, Payable to Other Broker-Dealer and Clearing Organization, Total"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PayablesToCustomers": {
+      "element": {
+        "name": "PayablesToCustomers",
+        "id": "srt_PayablesToCustomers",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Payable to Customer"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateCollectionsOfPrincipal": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateCollectionsOfPrincipal",
+        "id": "srt_MortgageLoansOnRealEstateCollectionsOfPrincipal",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Collections of Principal"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "6",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateFaceAmountOfMortgages": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateFaceAmountOfMortgages",
+        "id": "srt_MortgageLoansOnRealEstateFaceAmountOfMortgages",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Face Amount of Mortgages"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateInterestRate": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateInterestRate",
+        "id": "srt_MortgageLoansOnRealEstateInterestRate",
+        "type": "dtr-types:percentItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Interest Rate"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstatePeriodicPaymentTerms": {
+      "element": {
+        "name": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+        "id": "srt_MortgageLoansOnRealEstatePeriodicPaymentTerms",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Periodic Payment Terms, Description"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+          "to": "MortgageLoansOnRealEstatePeriodicPaymentTermsLevelPayments",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+          "to": "MortgageLoansOnRealEstatePeriodicPaymentTermsVaryingAmounts",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+          "to": "SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePeriodicPaymentTermsExtensibleEnumeration",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+          "to": "MortgageLoansOnRealEstatePeriodicPaymentTermsBalloonPaymentToBeReceived",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+          "to": "MortgageLoansOnRealEstatePeriodicPaymentTermsLevelPayments",
+          "order": 5.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+          "to": "MortgageLoansOnRealEstatePeriodicPaymentTermsVaryingAmounts",
+          "order": 6.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+          "to": "SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePeriodicPaymentTermsExtensibleEnumeration",
+          "order": 7.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+          "to": "MortgageLoansOnRealEstatePeriodicPaymentTermsBalloonPaymentToBeReceived",
+          "order": 8.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstatePrincipalAmountOfDelinquentLoans": {
+      "element": {
+        "name": "MortgageLoansOnRealEstatePrincipalAmountOfDelinquentLoans",
+        "id": "srt_MortgageLoansOnRealEstatePrincipalAmountOfDelinquentLoans",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Principal Amount of Delinquent Loans"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateDescriptionLoanCategoryAxis": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateDescriptionLoanCategoryAxis",
+        "id": "srt_MortgageLoansOnRealEstateDescriptionLoanCategoryAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Loan Category [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateDescriptionLoanCategoryAxis",
+          "to": "MortgageLoansOnRealEstateLoanCategoryDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateDescriptionLoanCategoryAxis",
+          "to": "MortgageLoansOnRealEstateLoanCategoryDomain",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateDescriptionLoanCategoryAxis",
+          "to": "MortgageLoansOnRealEstateLoanCategoryDomain",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstateLineItems": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateLineItems",
+        "id": "srt_MortgageLoansOnRealEstateLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstateNumberOfLoans",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstateInterestRate",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoanOnRealEstateFinalMaturityDate",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstatePriorLiens1",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstateFaceAmountOfMortgages",
+          "order": 60.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstatePrincipalAmountOfDelinquentLoans",
+          "order": 70.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstateDelinquentPrincipalOrInterestAcquiredFromAffiliates",
+          "order": 80.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "SecSchedule1229InvestmentInMortgageLoansOnRealEstateLocationOfPropertyExtensibleList",
+          "order": 90.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstateScheduleTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstateNumberOfLoans",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstateInterestRate",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoanOnRealEstateFinalMaturityDate",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstatePeriodicPaymentTerms",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstatePriorLiens1",
+          "order": 9.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstateFaceAmountOfMortgages",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstatePrincipalAmountOfDelinquentLoans",
+          "order": 11.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "MortgageLoansOnRealEstateDelinquentPrincipalOrInterestAcquiredFromAffiliates",
+          "order": 12.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLineItems",
+          "to": "SecSchedule1229InvestmentInMortgageLoansOnRealEstateLocationOfPropertyExtensibleList",
+          "order": 13.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstateScheduleTable": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateScheduleTable",
+        "id": "srt_MortgageLoansOnRealEstateScheduleTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate Schedule [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "StatementGeographicalAxis",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "MortgageLoansOnRealEstateDescriptionLoanCategoryAxis",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "MortgageLoansOnRealEstateLoanTypeAxis",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "MortgageLoansOnRealEstateOriginalLoanAmountAxis",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "RangeAxis",
+          "order": 60.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "MortgageLoansOnRealEstateLineItems",
+          "order": 70.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "StatementGeographicalAxis",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "MortgageLoansOnRealEstateDescriptionLoanCategoryAxis",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "MortgageLoansOnRealEstateLoanTypeAxis",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "MortgageLoansOnRealEstateOriginalLoanAmountAxis",
+          "order": 5.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateScheduleTable",
+          "to": "RangeAxis",
+          "order": 6.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstateByLoanDisclosureTextBlock": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateByLoanDisclosureTextBlock",
+        "id": "srt_MortgageLoansOnRealEstateByLoanDisclosureTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "8",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "6",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateByLoanDisclosureTextBlock",
+          "to": "MortgageLoansOnRealEstateScheduleTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateByLoanDisclosureTextBlock",
+          "to": "MortgageLoansOnRealEstateCollectionsOfPrincipal",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateByLoanDisclosureTextBlock",
+          "to": "MortgageLoansOnRealEstateOtherRequiredDisclosuresAbstract",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "BankLoans": {
+      "element": {
+        "name": "BankLoans",
+        "id": "srt_BankLoans",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Bank Loan, Short-Term"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateDelinquentPrincipalOrInterestAcquiredFromAffiliates": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateDelinquentPrincipalOrInterestAcquiredFromAffiliates",
+        "id": "srt_MortgageLoansOnRealEstateDelinquentPrincipalOrInterestAcquiredFromAffiliates",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Delinquent Principal or Interest, Acquired from Affiliates"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Subparagraph": "(b)",
+            "Footnote": "10",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstatePeriodicPaymentTermsLevelPayments": {
+      "element": {
+        "name": "MortgageLoansOnRealEstatePeriodicPaymentTermsLevelPayments",
+        "id": "srt_MortgageLoansOnRealEstatePeriodicPaymentTermsLevelPayments",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Periodic Payment Terms, Level Payment, Description"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstatePeriodicPaymentTermsVaryingAmounts": {
+      "element": {
+        "name": "MortgageLoansOnRealEstatePeriodicPaymentTermsVaryingAmounts",
+        "id": "srt_MortgageLoansOnRealEstatePeriodicPaymentTermsVaryingAmounts",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Periodic Payment Terms, Varying Amount, Description"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateOtherRequiredDisclosuresAbstract": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateOtherRequiredDisclosuresAbstract",
+        "id": "srt_MortgageLoansOnRealEstateOtherRequiredDisclosuresAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Other Disclosure [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateOtherRequiredDisclosuresAbstract",
+          "to": "MortgageLoansOnRealEstateTransactionsWithAffiliates",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOtherRequiredDisclosuresAbstract",
+          "to": "MortgageLoansOnRealEstateRenewedAndExtended",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOtherRequiredDisclosuresAbstract",
+          "to": "MortgageLoansOnRealEstateFederalIncomeTaxBasis1",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOtherRequiredDisclosuresAbstract",
+          "to": "MortgageLoansOnRealEstateReserves",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOtherRequiredDisclosuresAbstract",
+          "to": "MortgageLoansOnRealEstateWriteDownOrReserveTable",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateWriteDownOrReserveTable": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateWriteDownOrReserveTable",
+        "id": "srt_MortgageLoansOnRealEstateWriteDownOrReserveTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Write-down or Reserve [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "7",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateWriteDownOrReserveTable",
+          "to": "MortgageLoansOnRealEstateWriteDownOrReserveByLoanAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateWriteDownOrReserveTable",
+          "to": "MortgageLoansOnRealEstateWriteDownOrReserveLineItems",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateWriteDownOrReserveTable",
+          "to": "MortgageLoansOnRealEstateWriteDownOrReserveByLoanAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateWriteDownOrReserveTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstateWriteDownOrReserveByLoanAxis": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateWriteDownOrReserveByLoanAxis",
+        "id": "srt_MortgageLoansOnRealEstateWriteDownOrReserveByLoanAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Write-down or Reserve by Loan [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "7",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateWriteDownOrReserveByLoanAxis",
+          "to": "MortgageLoansOnRealEstateWriteDownOrReserveLoanDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateWriteDownOrReserveByLoanAxis",
+          "to": "MortgageLoansOnRealEstateWriteDownOrReserveLoanDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateWriteDownOrReserveTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateWriteDownOrReserveByLoanAxis",
+          "to": "MortgageLoansOnRealEstateWriteDownOrReserveLoanDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateWriteDownOrReserveTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstateWriteDownOrReserveLoanDomain": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateWriteDownOrReserveLoanDomain",
+        "id": "srt_MortgageLoansOnRealEstateWriteDownOrReserveLoanDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Write-down or Reserve, Loan [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "7",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateWriteDownOrReserveLineItems": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateWriteDownOrReserveLineItems",
+        "id": "srt_MortgageLoansOnRealEstateWriteDownOrReserveLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Write-down or Reserve [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "7",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateWriteDownOrReserveLineItems",
+          "to": "MortgageLoansOnRealEstateWriteDownOrReserveBasis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateWriteDownOrReserveLineItems",
+          "to": "MortgageLoansOnRealEstateWriteDownOrReserveTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateWriteDownOrReserveTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateWriteDownOrReserveLineItems",
+          "to": "MortgageLoansOnRealEstateWriteDownOrReserveBasis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateWriteDownOrReserveTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstateWriteDownOrReserveBasis": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateWriteDownOrReserveBasis",
+        "id": "srt_MortgageLoansOnRealEstateWriteDownOrReserveBasis",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Write-down or Reserve, Basis"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "7",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateLoanTypeAxis": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateLoanTypeAxis",
+        "id": "srt_MortgageLoansOnRealEstateLoanTypeAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Loan Type [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateLoanTypeAxis",
+          "to": "MortgageLoansOnRealEstateLoanTypeDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateLoanTypeAxis",
+          "to": "MortgageLoansOnRealEstateLoanTypeDomain",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateLoanTypeAxis",
+          "to": "MortgageLoansOnRealEstateLoanTypeDomain",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstateLoanTypeDomain": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateLoanTypeDomain",
+        "id": "srt_MortgageLoansOnRealEstateLoanTypeDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Loan Type [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateOriginalLoanAmountDomain": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+        "id": "srt_MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Original Loan Amount [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "to": "MortgageLoansUnder250000Member",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "to": "MortgageLoansBetween250000And499999Member",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "to": "MortgageLoansBetween500000And749999Member",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "to": "MortgageLoansBetween750000And999999Member",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "to": "MortgageLoansOver1000000Member",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "to": "MortgageLoansUnder250000Member",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "to": "MortgageLoansBetween250000And499999Member",
+          "order": 11.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "to": "MortgageLoansBetween500000And749999Member",
+          "order": 12.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "to": "MortgageLoansBetween750000And999999Member",
+          "order": 13.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "to": "MortgageLoansOver1000000Member",
+          "order": 14.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstateOriginalLoanAmountAxis": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateOriginalLoanAmountAxis",
+        "id": "srt_MortgageLoansOnRealEstateOriginalLoanAmountAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Original Amount [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountAxis",
+          "to": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountAxis",
+          "to": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "order": 5.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateOriginalLoanAmountAxis",
+          "to": "MortgageLoansOnRealEstateOriginalLoanAmountDomain",
+          "order": 5.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        }
+      ]
+    },
+    "MortgageLoansUnder250000Member": {
+      "element": {
+        "name": "MortgageLoansUnder250000Member",
+        "id": "srt_MortgageLoansUnder250000Member",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans under $250,000 [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansBetween250000And499999Member": {
+      "element": {
+        "name": "MortgageLoansBetween250000And499999Member",
+        "id": "srt_MortgageLoansBetween250000And499999Member",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans between $250,000 and $499,999 [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansBetween500000And749999Member": {
+      "element": {
+        "name": "MortgageLoansBetween500000And749999Member",
+        "id": "srt_MortgageLoansBetween500000And749999Member",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans between $500,000 and $749,999 [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansBetween750000And999999Member": {
+      "element": {
+        "name": "MortgageLoansBetween750000And999999Member",
+        "id": "srt_MortgageLoansBetween750000And999999Member",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans between $750,000 and $999,999 [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOver1000000Member": {
+      "element": {
+        "name": "MortgageLoansOver1000000Member",
+        "id": "srt_MortgageLoansOver1000000Member",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans over $1,000,000 [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateNumberOfLoans": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateNumberOfLoans",
+        "id": "srt_MortgageLoansOnRealEstateNumberOfLoans",
+        "type": "xbrli:integerItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Number of Loans"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateAbstract": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateAbstract",
+        "id": "srt_MortgageLoansOnRealEstateAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateAbstract",
+          "to": "MortgageLoansOnRealEstateByLoanDisclosureTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoanOnRealEstateFinalMaturityDate": {
+      "element": {
+        "name": "MortgageLoanOnRealEstateFinalMaturityDate",
+        "id": "srt_MortgageLoanOnRealEstateFinalMaturityDate",
+        "type": "xbrli:dateItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Final Maturity Date"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstatePeriodicPaymentTermsBalloonPaymentToBeReceived": {
+      "element": {
+        "name": "MortgageLoansOnRealEstatePeriodicPaymentTermsBalloonPaymentToBeReceived",
+        "id": "srt_MortgageLoansOnRealEstatePeriodicPaymentTermsBalloonPaymentToBeReceived",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Periodic Payment Terms, Balloon Payment to be Received"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstatePriorLiens1": {
+      "element": {
+        "name": "MortgageLoansOnRealEstatePriorLiens1",
+        "id": "srt_MortgageLoansOnRealEstatePriorLiens1",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Prior Lien, Amount"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfAtlantaMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfAtlantaMember",
+        "id": "srt_FederalHomeLoanBankOfAtlantaMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of Atlanta [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfBostonMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfBostonMember",
+        "id": "srt_FederalHomeLoanBankOfBostonMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of Boston [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfChicagoMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfChicagoMember",
+        "id": "srt_FederalHomeLoanBankOfChicagoMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of Chicago [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfCincinnatiMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfCincinnatiMember",
+        "id": "srt_FederalHomeLoanBankOfCincinnatiMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of Cincinnati [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfDallasMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfDallasMember",
+        "id": "srt_FederalHomeLoanBankOfDallasMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of Dallas [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfDesMoinesMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfDesMoinesMember",
+        "id": "srt_FederalHomeLoanBankOfDesMoinesMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of Des Moines [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfIndianapolisMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfIndianapolisMember",
+        "id": "srt_FederalHomeLoanBankOfIndianapolisMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of Indianapolis [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfNewYorkMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfNewYorkMember",
+        "id": "srt_FederalHomeLoanBankOfNewYorkMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of New York [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfPittsburghMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfPittsburghMember",
+        "id": "srt_FederalHomeLoanBankOfPittsburghMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of Pittsburgh [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfSanFranciscoMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfSanFranciscoMember",
+        "id": "srt_FederalHomeLoanBankOfSanFranciscoMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of San Francisco [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfSeattleMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfSeattleMember",
+        "id": "srt_FederalHomeLoanBankOfSeattleMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of Seattle [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FederalHomeLoanBankOfTopekaMember": {
+      "element": {
+        "name": "FederalHomeLoanBankOfTopekaMember",
+        "id": "srt_FederalHomeLoanBankOfTopekaMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Federal Home Loan Bank of Topeka [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ShortTermDebtOtherAverageRatePaid": {
+      "element": {
+        "name": "ShortTermDebtOtherAverageRatePaid",
+        "id": "srt_ShortTermDebtOtherAverageRatePaid",
+        "type": "dtr-types:percentItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Short-Term Debt, Other, Average Rate Paid"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(3)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "LongTermDebtAverageRatePaid": {
+      "element": {
+        "name": "LongTermDebtAverageRatePaid",
+        "id": "srt_LongTermDebtAverageRatePaid",
+        "type": "dtr-types:percentItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Long-Term Debt, Average Rate Paid"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(3)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

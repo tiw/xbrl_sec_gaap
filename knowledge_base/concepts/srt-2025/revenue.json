@@ -1,0 +1,656 @@
+{
+  "theme": "revenue",
+  "taxonomy": "srt-2025",
+  "concept_count": 16,
+  "concepts": {
+    "RealEstateFederalIncomeTaxBasis": {
+      "element": {
+        "name": "RealEstateFederalIncomeTaxBasis",
+        "id": "srt_RealEstateFederalIncomeTaxBasis",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate, Federal Income Tax Basis"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Footnote": "6",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DecreaseDueToSalesOfMineralsInPlace": {
+      "element": {
+        "name": "DecreaseDueToSalesOfMineralsInPlace",
+        "id": "srt_DecreaseDueToSalesOfMineralsInPlace",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Sale of Mineral in Place"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "NetIncreaseDecreaseInSalesAndTransferPricesAndProductionCosts": {
+      "element": {
+        "name": "NetIncreaseDecreaseInSalesAndTransferPricesAndProductionCosts",
+        "id": "srt_NetIncreaseDecreaseInSalesAndTransferPricesAndProductionCosts",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Sale and Transfer Prices and Production Cost, Increase (Decrease)"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "AverageSalesPrices": {
+      "element": {
+        "name": "AverageSalesPrices",
+        "id": "srt_AverageSalesPrices",
+        "type": "srt-types:perUnitItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Average Sale Price Per Unit"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1204",
+            "Paragraph": "b",
+            "Subparagraph": "(1)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "AverageSalesPriceAndProductionCostsPerUnitOfProductionTable": {
+      "element": {
+        "name": "AverageSalesPriceAndProductionCostsPerUnitOfProductionTable",
+        "id": "srt_AverageSalesPriceAndProductionCostsPerUnitOfProductionTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Average Sale Price and Production Cost Per Unit [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1204",
+            "Paragraph": "b",
+            "Subparagraph": "(1)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1204",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1204",
+            "Paragraph": "b",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "AverageSalesPriceAndProductionCostsPerUnitOfProductionTable",
+          "to": "ReserveQuantitiesByTypeOfReserveAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "AverageSalesPriceAndProductionCostsPerUnitOfProductionTable",
+          "to": "StatementGeographicalAxis",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        },
+        {
+          "from": "AverageSalesPriceAndProductionCostsPerUnitOfProductionTable",
+          "to": "ConsolidatedOilAndGasProductionAbstract",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "AverageSalesPriceAndProductionCostsPerUnitOfProductionTable",
+          "to": "ReserveQuantitiesByTypeOfReserveAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesAverageSalesPriceAndProductionCostsPerUnitOfProductionTable"
+        },
+        {
+          "from": "AverageSalesPriceAndProductionCostsPerUnitOfProductionTable",
+          "to": "StatementGeographicalAxis",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustriesAverageSalesPriceAndProductionCostsPerUnitOfProductionTable"
+        }
+      ]
+    },
+    "SalesAndTransfersOfOilAndGasProducedNetOfProductionCosts": {
+      "element": {
+        "name": "SalesAndTransfersOfOilAndGasProducedNetOfProductionCosts",
+        "id": "srt_SalesAndTransfersOfOilAndGasProducedNetOfProductionCosts",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Standardized Measure, Discounted Future Net Cash Flow, Sale and Transfer of Oil and Gas Produced"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "OilAndGasNetProductionAverageSalesPriceAndAverageProductionCostsDisclosureTextBlock": {
+      "element": {
+        "name": "OilAndGasNetProductionAverageSalesPriceAndAverageProductionCostsDisclosureTextBlock",
+        "id": "srt_OilAndGasNetProductionAverageSalesPriceAndAverageProductionCostsDisclosureTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Average Sale Price and Production Cost [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1204",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "OilAndGasNetProductionAverageSalesPriceAndAverageProductionCostsDisclosureTextBlock",
+          "to": "AverageSalesPriceAndProductionCostsPerUnitOfProductionTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfCondensedIncomeStatementTableTextBlock": {
+      "element": {
+        "name": "ScheduleOfCondensedIncomeStatementTableTextBlock",
+        "id": "srt_ScheduleOfCondensedIncomeStatementTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Income Statement [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfCondensedIncomeStatementTableTextBlock",
+          "to": "CondensedIncomeStatementTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ProvedDevelopedAndUndevelopedReservesSalesOfMineralsInPlace": {
+      "element": {
+        "name": "ProvedDevelopedAndUndevelopedReservesSalesOfMineralsInPlace",
+        "id": "srt_ProvedDevelopedAndUndevelopedReservesSalesOfMineralsInPlace",
+        "type": "dtr-types:volumeItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Proved Reserve, Quantity, Volume, Sale of Mineral in Place"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "CondensedIncomeStatementsCaptionsLineItems": {
+      "element": {
+        "name": "CondensedIncomeStatementsCaptionsLineItems",
+        "id": "srt_CondensedIncomeStatementsCaptionsLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Income Statements, Captions [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "CondensedIncomeStatementsCaptionsLineItems",
+          "to": "CondensedIncomeStatementTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedIncomeStatementTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstateFederalIncomeTaxBasis1": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateFederalIncomeTaxBasis1",
+        "id": "srt_MortgageLoansOnRealEstateFederalIncomeTaxBasis1",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Companies, Investment in Mortgage Loans on Real Estate, Federal Income Tax Basis"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column G",
+            "Footnote": "8",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "CondensedIncomeStatementTable": {
+      "element": {
+        "name": "CondensedIncomeStatementTable",
+        "id": "srt_CondensedIncomeStatementTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Income Statement [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "CondensedIncomeStatementTable",
+          "to": "LegalEntityAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedIncomeStatementTable",
+          "to": "ConsolidatedEntitiesAxis",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedIncomeStatementTable",
+          "to": "ConsolidationItemsAxis",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedIncomeStatementTable",
+          "to": "CondensedIncomeStatementsCaptionsLineItems",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "CondensedIncomeStatementTable",
+          "to": "LegalEntityAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedIncomeStatementTable"
+        },
+        {
+          "from": "CondensedIncomeStatementTable",
+          "to": "ConsolidatedEntitiesAxis",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedIncomeStatementTable"
+        },
+        {
+          "from": "CondensedIncomeStatementTable",
+          "to": "ConsolidationItemsAxis",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedIncomeStatementTable"
+        }
+      ]
+    },
+    "CondensedStatementOfComprehensiveIncomeTable": {
+      "element": {
+        "name": "CondensedStatementOfComprehensiveIncomeTable",
+        "id": "srt_CondensedStatementOfComprehensiveIncomeTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Statement of Comprehensive Income [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "CondensedStatementOfComprehensiveIncomeTable",
+          "to": "LegalEntityAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedStatementOfComprehensiveIncomeTable",
+          "to": "ConsolidatedEntitiesAxis",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedStatementOfComprehensiveIncomeTable",
+          "to": "ConsolidationItemsAxis",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedStatementOfComprehensiveIncomeTable",
+          "to": "CondensedStatementOfIncomeCaptionsLineItems",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "CondensedStatementOfComprehensiveIncomeTable",
+          "to": "LegalEntityAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedStatementOfComprehensiveIncomeTable"
+        },
+        {
+          "from": "CondensedStatementOfComprehensiveIncomeTable",
+          "to": "ConsolidatedEntitiesAxis",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedStatementOfComprehensiveIncomeTable"
+        },
+        {
+          "from": "CondensedStatementOfComprehensiveIncomeTable",
+          "to": "ConsolidationItemsAxis",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedStatementOfComprehensiveIncomeTable"
+        }
+      ]
+    },
+    "CondensedStatementOfIncomeCaptionsLineItems": {
+      "element": {
+        "name": "CondensedStatementOfIncomeCaptionsLineItems",
+        "id": "srt_CondensedStatementOfIncomeCaptionsLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Statement of Income Captions [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "CondensedStatementOfIncomeCaptionsLineItems",
+          "to": "CondensedStatementOfComprehensiveIncomeTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformationCondensedStatementOfComprehensiveIncomeTable"
+        }
+      ]
+    },
+    "CondensedStatementOfComprehensiveIncomeTableTextBlock": {
+      "element": {
+        "name": "CondensedStatementOfComprehensiveIncomeTableTextBlock",
+        "id": "srt_CondensedStatementOfComprehensiveIncomeTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Statement of Comprehensive Income [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "CondensedStatementOfComprehensiveIncomeTableTextBlock",
+          "to": "CondensedStatementOfComprehensiveIncomeTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1217InsuranceCompaniesReinsuranceAndCoinsuranceIncomeNettedAgainstPremiumCeded": {
+      "element": {
+        "name": "SecSchedule1217InsuranceCompaniesReinsuranceAndCoinsuranceIncomeNettedAgainstPremiumCeded",
+        "id": "srt_SecSchedule1217InsuranceCompaniesReinsuranceAndCoinsuranceIncomeNettedAgainstPremiumCeded",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-17, Insurance Companies, Reinsurance and Coinsurance Income Netted Against Premium Ceded"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Paragraph": "Column C",
+            "Footnote": "1",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

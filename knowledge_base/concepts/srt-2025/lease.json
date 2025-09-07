@@ -1,0 +1,392 @@
+{
+  "theme": "lease",
+  "taxonomy": "srt-2025",
+  "concept_count": 11,
+  "concepts": {
+    "DescriptionOfGuaranteesGivenByParentCompany": {
+      "element": {
+        "name": "DescriptionOfGuaranteesGivenByParentCompany",
+        "id": "srt_DescriptionOfGuaranteesGivenByParentCompany",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Description of Guarantees Given by Registrant"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ChiefOperatingOfficerMember": {
+      "element": {
+        "name": "ChiefOperatingOfficerMember",
+        "id": "srt_ChiefOperatingOfficerMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Chief Operating Officer [Member]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DescriptionOfMaterialContingenciesOfParentCompany": {
+      "element": {
+        "name": "DescriptionOfMaterialContingenciesOfParentCompany",
+        "id": "srt_DescriptionOfMaterialContingenciesOfParentCompany",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Description of Material Contingencies of Registrant"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ParentCompanyMember": {
+      "element": {
+        "name": "ParentCompanyMember",
+        "id": "srt_ParentCompanyMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Parent Company [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          },
+          {},
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MinimumRemainingTermsOfLeasesAndConcessionsOnUndevelopedAcreage1": {
+      "element": {
+        "name": "MinimumRemainingTermsOfLeasesAndConcessionsOnUndevelopedAcreage1",
+        "id": "srt_MinimumRemainingTermsOfLeasesAndConcessionsOnUndevelopedAcreage1",
+        "type": "xbrli:durationItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Undeveloped Acreage, Minimum Remaining Term"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1208",
+            "Paragraph": "b",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "InterestRateAndInterestDifferentialAnalysisLineItems": {
+      "element": {
+        "name": "InterestRateAndInterestDifferentialAnalysisLineItems",
+        "id": "srt_InterestRateAndInterestDifferentialAnalysisLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest Rate and Interest Differential Analysis [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(ii)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(i)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(iii)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "InterestRateAndInterestDifferentialAnalysisLineItems",
+          "to": "InterestRateAndInterestDifferentialAnalysisTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftInterestRateAndInterestDifferentialAnalysisTable"
+        }
+      ]
+    },
+    "InterestRateAndInterestDifferentialAnalysisTable": {
+      "element": {
+        "name": "InterestRateAndInterestDifferentialAnalysisTable",
+        "id": "srt_InterestRateAndInterestDifferentialAnalysisTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest Rate and Interest Differential Analysis [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(ii)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(i)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(iii)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "InterestRateAndInterestDifferentialAnalysisTable",
+          "to": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "InterestRateAndInterestDifferentialAnalysisTable",
+          "to": "InterestRateAndInterestDifferentialAnalysisLineItems",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "InterestRateAndInterestDifferentialAnalysisTable",
+          "to": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftInterestRateAndInterestDifferentialAnalysisTable"
+        }
+      ]
+    },
+    "ObligorGroupNotMateriallyDifferent": {
+      "element": {
+        "name": "ObligorGroupNotMateriallyDifferent",
+        "id": "srt_ObligorGroupNotMateriallyDifferent",
+        "type": "xbrli:booleanItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Obligor Group, Not Materially Different [true false]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(4)(vi)(A)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FinanceSubsidiaryIssuerGuaranteedByParent": {
+      "element": {
+        "name": "FinanceSubsidiaryIssuerGuaranteedByParent",
+        "id": "srt_FinanceSubsidiaryIssuerGuaranteedByParent",
+        "type": "xbrli:booleanItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Finance Subsidiary Issuer, Guaranteed by Parent [true false]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(4)(vi)(C)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FinanceSubsidiaryIssuerCoissuedWithParent": {
+      "element": {
+        "name": "FinanceSubsidiaryIssuerCoissuedWithParent",
+        "id": "srt_FinanceSubsidiaryIssuerCoissuedWithParent",
+        "type": "xbrli:booleanItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Finance Subsidiary Issuer, Coissued with Parent [true false]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(4)(vi)(D)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "AffiliateGroupSecurityPledgedAsCollateralNotMateriallyDifferent": {
+      "element": {
+        "name": "AffiliateGroupSecurityPledgedAsCollateralNotMateriallyDifferent",
+        "id": "srt_AffiliateGroupSecurityPledgedAsCollateralNotMateriallyDifferent",
+        "type": "xbrli:booleanItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Affiliate Group, Security Pledged as Collateral, Not Materially Different [true false]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "02",
+            "Paragraph": "a",
+            "Subparagraph": "(4)(vi)(A)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

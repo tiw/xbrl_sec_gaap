@@ -1,0 +1,41 @@
+{
+  "version": "2025",
+  "generated_date": "2025",
+  "description": "XBRL 2025 GAAP and SEC Reporting Taxonomy Knowledge Base",
+  "taxonomies": {
+    "us-gaap-2025": {
+      "name": "US-GAAP",
+      "version": "2025",
+      "namespace": "http://fasb.org/us-gaap/2025",
+      "concept_count": 17335,
+      "role_count": 457
+    },
+    "srt-2025": {
+      "name": "SRT",
+      "version": "2025",
+      "namespace": "http://fasb.org/srt/2025",
+      "concept_count": 632,
+      "role_count": 47
+    }
+  },
+  "statistics": {
+    "us-gaap-2025": {
+      "abstract_count": 5369,
+      "concrete_count": 11966,
+      "monetary_count": 7595,
+      "text_count": 980,
+      "presentation_relationships": 21327,
+      "calculation_relationships": 2406,
+      "definition_relationships": 18853
+    },
+    "srt-2025": {
+      "abstract_count": 393,
+      "concrete_count": 239,
+      "monetary_count": 57,
+      "text_count": 41,
+      "presentation_relationships": 449,
+      "calculation_relationships": 48,
+      "definition_relationships": 440
+    }
+  }
+}

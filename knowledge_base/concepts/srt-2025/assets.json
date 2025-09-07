@@ -1,0 +1,3961 @@
+{
+  "theme": "assets",
+  "taxonomy": "srt-2025",
+  "concept_count": 68,
+  "concepts": {
+    "ConsolidatedPropertyAndCasualtyInsuranceEntityMember": {
+      "element": {
+        "name": "ConsolidatedPropertyAndCasualtyInsuranceEntityMember",
+        "id": "srt_ConsolidatedPropertyAndCasualtyInsuranceEntityMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriters, Consolidated Property and Casualty Insurance Entity [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(a)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "EquityInvestmentInPropertyAndCasualtyInsuranceInvesteeMember": {
+      "element": {
+        "name": "EquityInvestmentInPropertyAndCasualtyInsuranceInvesteeMember",
+        "id": "srt_EquityInvestmentInPropertyAndCasualtyInsuranceInvesteeMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriters, Equity Investment in Property and Casualty Insurance Investee [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateAndAccumulatedDepreciationNameOfPropertyDomain": {
+      "element": {
+        "name": "RealEstateAndAccumulatedDepreciationNameOfPropertyDomain",
+        "id": "srt_RealEstateAndAccumulatedDepreciationNameOfPropertyDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Name of Property [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RealEstateAndAccumulatedDepreciationDescriptionOfPropertyAxis": {
+      "element": {
+        "name": "RealEstateAndAccumulatedDepreciationDescriptionOfPropertyAxis",
+        "id": "srt_RealEstateAndAccumulatedDepreciationDescriptionOfPropertyAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Name of Property [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "RealEstateAndAccumulatedDepreciationDescriptionOfPropertyAxis",
+          "to": "RealEstateAndAccumulatedDepreciationNameOfPropertyDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "RealEstateAndAccumulatedDepreciationDescriptionOfPropertyAxis",
+          "to": "RealEstateAndAccumulatedDepreciationNameOfPropertyDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateWriteDownOrReserveTable"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationDescriptionOfPropertyAxis",
+          "to": "RealEstateAndAccumulatedDepreciationNameOfPropertyDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateWriteDownOrReserveTable"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationDescriptionOfPropertyAxis",
+          "to": "RealEstateAndAccumulatedDepreciationNameOfPropertyDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationDescriptionOfPropertyAxis",
+          "to": "RealEstateAndAccumulatedDepreciationNameOfPropertyDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        }
+      ]
+    },
+    "RealEstateAndAccumulatedDepreciationByPropertyTable": {
+      "element": {
+        "name": "RealEstateAndAccumulatedDepreciationByPropertyTable",
+        "id": "srt_RealEstateAndAccumulatedDepreciationByPropertyTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate and Accumulated Depreciation, by Property [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "RealEstateAndAccumulatedDepreciationByPropertyTable",
+          "to": "RealEstateAndAccumulatedDepreciationDescriptionOfPropertyAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationByPropertyTable",
+          "to": "StatementGeographicalAxis",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationByPropertyTable",
+          "to": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationByPropertyTable",
+          "to": "RealEstateAndAccumulatedDepreciationLineItems",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "RealEstateAndAccumulatedDepreciationByPropertyTable",
+          "to": "RealEstateAndAccumulatedDepreciationDescriptionOfPropertyAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationByPropertyTable",
+          "to": "StatementGeographicalAxis",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "RealEstateAndAccumulatedDepreciationByPropertyTable",
+          "to": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        }
+      ]
+    },
+    "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain": {
+      "element": {
+        "name": "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+        "id": "srt_PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriters, Affiliation with Registrant [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(b)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(a)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column J",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column K",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+          "to": "ConsolidatedPropertyAndCasualtyInsuranceEntityMember",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        },
+        {
+          "from": "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+          "to": "UnconsolidatedPropertyAndCasualtyInsuranceEntityMember",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        },
+        {
+          "from": "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+          "to": "EquityInvestmentInPropertyAndCasualtyInsuranceInvesteeMember",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+          "to": "ConsolidatedPropertyAndCasualtyInsuranceEntityMember",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        },
+        {
+          "from": "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+          "to": "UnconsolidatedPropertyAndCasualtyInsuranceEntityMember",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        },
+        {
+          "from": "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+          "to": "EquityInvestmentInPropertyAndCasualtyInsuranceInvesteeMember",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        }
+      ]
+    },
+    "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersByAffiliationWithRegistrantAxis": {
+      "element": {
+        "name": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersByAffiliationWithRegistrantAxis",
+        "id": "srt_SupplementalInformationForPropertyCasualtyInsuranceUnderwritersByAffiliationWithRegistrantAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriters, Affiliation with Registrant [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(b)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(a)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column J",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column K",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersByAffiliationWithRegistrantAxis",
+          "to": "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersByAffiliationWithRegistrantAxis",
+          "to": "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        },
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersByAffiliationWithRegistrantAxis",
+          "to": "PropertyCasualtyInsuranceUnderwritersAffiliationWithRegistrantDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        }
+      ]
+    },
+    "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems": {
+      "element": {
+        "name": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems",
+        "id": "srt_SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriters [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(b)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(a)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column J",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column K",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems",
+          "to": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantNameExtensibleEnumeration",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        },
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems",
+          "to": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantOmittedInformation",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        },
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems",
+          "to": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantSeparateFiling",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems",
+          "to": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        },
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems",
+          "to": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantNameExtensibleEnumeration",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        },
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems",
+          "to": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantOmittedInformation",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        },
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems",
+          "to": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantSeparateFiling",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        }
+      ]
+    },
+    "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable": {
+      "element": {
+        "name": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable",
+        "id": "srt_SupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriters [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(b)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(a)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column J",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column K",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable",
+          "to": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersByAffiliationWithRegistrantAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        },
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable",
+          "to": "RangeAxis",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        },
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable",
+          "to": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersLineItems",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable",
+          "to": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersByAffiliationWithRegistrantAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        },
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable",
+          "to": "RangeAxis",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwritersSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable"
+        }
+      ]
+    },
+    "ScheduleOfSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTextBlock": {
+      "element": {
+        "name": "ScheduleOfSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTextBlock",
+        "id": "srt_ScheduleOfSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriters [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTextBlock",
+          "to": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersAbstract": {
+      "element": {
+        "name": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersAbstract",
+        "id": "srt_SupplementalInformationForPropertyCasualtyInsuranceUnderwritersAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriters [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersAbstract",
+          "to": "ScheduleOfSupplementalInformationForPropertyCasualtyInsuranceUnderwritersTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-18SupplementalInformationForProperty-CasualtyInsuranceUnderwriters"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "UnconsolidatedPropertyAndCasualtyInsuranceEntityMember": {
+      "element": {
+        "name": "UnconsolidatedPropertyAndCasualtyInsuranceEntityMember",
+        "id": "srt_UnconsolidatedPropertyAndCasualtyInsuranceEntityMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriters, Unconsolidated Property and Casualty Insurance Entity [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(b)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTextBlock": {
+      "element": {
+        "name": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTextBlock",
+        "id": "srt_SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-15, Insurance Companies, Summary of Investments, Other than Investments in Related Parties [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "15",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTextBlock",
+          "to": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-15SummaryOfInvestments-OtherThanInvestmentsInRelatedParties"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTable": {
+      "element": {
+        "name": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTable",
+        "id": "srt_SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-15, Insurance Companies, Summary of Investments, Other than Investments in Related Parties [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "15",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTable",
+          "to": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesReportableDataLineItems",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-15SummaryOfInvestments-OtherThanInvestmentsInRelatedParties"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesReportableDataLineItems": {
+      "element": {
+        "name": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesReportableDataLineItems",
+        "id": "srt_SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesReportableDataLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-15, Insurance Companies, Summary of Investments, Other than Investments in Related Parties [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "15",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesReportableDataLineItems",
+          "to": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesCarryingAmountExplanation",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-15SummaryOfInvestments-OtherThanInvestmentsInRelatedParties"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesReportableDataLineItems",
+          "to": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-15SummaryOfInvestments-OtherThanInvestmentsInRelatedPartiesSummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTable"
+        },
+        {
+          "from": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesReportableDataLineItems",
+          "to": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesCarryingAmountExplanation",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-15SummaryOfInvestments-OtherThanInvestmentsInRelatedPartiesSummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTable"
+        }
+      ]
+    },
+    "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesCarryingAmountExplanation": {
+      "element": {
+        "name": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesCarryingAmountExplanation",
+        "id": "srt_SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesCarryingAmountExplanation",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-15, Insurance Companies, Summary of Investments, Other than Investments in Related Parties, Difference in Amounts, Explanation"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "15",
+            "Paragraph": "Column D",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+        "id": "srt_MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Real Estate, Type of Property [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+          "to": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+          "to": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+          "to": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+          "to": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+          "to": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateDescriptionTypeOfPropertyAxis",
+          "to": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        }
+      ]
+    },
+    "MortgageLoansOnRealEstateNamePropertyTypeDomain": {
+      "element": {
+        "name": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+        "id": "srt_MortgageLoansOnRealEstateNamePropertyTypeDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Real Estate [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column I",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column H",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column G",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column F",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "ApartmentBuildingMember",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "RetailSiteMember",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "WarehouseMember",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "IndustrialPropertyMember",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "OfficeBuildingMember",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "HotelMember",
+          "order": 60.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "OtherPropertyMember",
+          "order": 70.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "MultifamilyMember",
+          "order": 80.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "SingleFamilyMember",
+          "order": 90.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciation"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "ApartmentBuildingMember",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "RetailSiteMember",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "WarehouseMember",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "IndustrialPropertyMember",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "OfficeBuildingMember",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "HotelMember",
+          "order": 60.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "OtherPropertyMember",
+          "order": 70.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "MultifamilyMember",
+          "order": 80.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "SingleFamilyMember",
+          "order": 90.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstate"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "ApartmentBuildingMember",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "RetailSiteMember",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "WarehouseMember",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "IndustrialPropertyMember",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "OfficeBuildingMember",
+          "order": 5.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "HotelMember",
+          "order": 6.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "OtherPropertyMember",
+          "order": 7.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "MultifamilyMember",
+          "order": 8.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "SingleFamilyMember",
+          "order": 9.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-29MortgageLoansOnRealEstateMortgageLoansOnRealEstateScheduleTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "ApartmentBuildingMember",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "RetailSiteMember",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "WarehouseMember",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "IndustrialPropertyMember",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "OfficeBuildingMember",
+          "order": 5.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "HotelMember",
+          "order": 6.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "OtherPropertyMember",
+          "order": 7.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "MultifamilyMember",
+          "order": 8.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        },
+        {
+          "from": "MortgageLoansOnRealEstateNamePropertyTypeDomain",
+          "to": "SingleFamilyMember",
+          "order": 9.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-28RealEstateAndAccumulatedDepreciationRealEstateAndAccumulatedDepreciationByPropertyTable"
+        }
+      ]
+    },
+    "ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis": {
+      "element": {
+        "name": "ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis",
+        "id": "srt_ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Investment, Name [Axis]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesAbstract": {
+      "element": {
+        "name": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesAbstract",
+        "id": "srt_SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-15, Insurance Companies, Summary of Investments, Other than Investments in Related Parties [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesAbstract",
+          "to": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-15SummaryOfInvestments-OtherThanInvestmentsInRelatedParties"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "IndustrialPropertyMember": {
+      "element": {
+        "name": "IndustrialPropertyMember",
+        "id": "srt_IndustrialPropertyMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Industrial Property [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "OtherPropertyMember": {
+      "element": {
+        "name": "OtherPropertyMember",
+        "id": "srt_OtherPropertyMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Other Property [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column A",
+            "Footnote": "2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1229InvestmentInMortgageLoansOnRealEstateLocationOfPropertyExtensibleList": {
+      "element": {
+        "name": "SecSchedule1229InvestmentInMortgageLoansOnRealEstateLocationOfPropertyExtensibleList",
+        "id": "srt_SecSchedule1229InvestmentInMortgageLoansOnRealEstateLocationOfPropertyExtensibleList",
+        "type": "enum2:enumerationSetItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Investment in Mortgage Loans on Real Estate, Location of Property [Extensible Enumeration]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column C",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column A",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems": {
+      "element": {
+        "name": "DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems",
+        "id": "srt_DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Distribution of Assets, Liabilities and Stockholders' Equity [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(1)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(3)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems",
+          "to": "InterestEarningAssetsAverageYieldAbstract",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems",
+          "to": "InterestEarningAssetsNetYield",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems",
+          "to": "InterestBearingLiabilitiesAverageRatePaidAbstract",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems",
+          "to": "DistributionOfAssetsLiabilitiesAndStockholdersEquityTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        },
+        {
+          "from": "DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems",
+          "to": "InterestEarningAssetsAverageYieldAbstract",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        },
+        {
+          "from": "DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems",
+          "to": "InterestEarningAssetsNetYield",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        },
+        {
+          "from": "DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems",
+          "to": "InterestBearingLiabilitiesAverageRatePaidAbstract",
+          "order": 11.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        }
+      ]
+    },
+    "InterestEarningAssetsAverageYieldAbstract": {
+      "element": {
+        "name": "InterestEarningAssetsAverageYieldAbstract",
+        "id": "srt_InterestEarningAssetsAverageYieldAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest-Earning Assets, Average Yield [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "FinancingReceivableBeforeAllowanceForCreditLossAverageYield",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "TaxableInvestmentSecuritiesAverageYield",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "NontaxableInvestmentSecuritiesAverageYield",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "InterestBearingDepositsInBanksAverageYield",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "FederalFundsSoldAverageYield",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "SecuritiesPurchasedUnderAgreementsToResellAverageYield",
+          "order": 60.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "ShortTermInvestmentsOtherAverageYield",
+          "order": 70.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "InterestEarningAssetsAverageYield",
+          "order": 80.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "FinancingReceivableBeforeAllowanceForCreditLossAverageYield",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "TaxableInvestmentSecuritiesAverageYield",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "NontaxableInvestmentSecuritiesAverageYield",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "InterestBearingDepositsInBanksAverageYield",
+          "order": 5.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "FederalFundsSoldAverageYield",
+          "order": 6.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "SecuritiesPurchasedUnderAgreementsToResellAverageYield",
+          "order": 7.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "ShortTermInvestmentsOtherAverageYield",
+          "order": 8.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        },
+        {
+          "from": "InterestEarningAssetsAverageYieldAbstract",
+          "to": "InterestEarningAssetsAverageYield",
+          "order": 9.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftDistributionOfAssetsLiabilitiesAndStockholdersEquityTable"
+        }
+      ]
+    },
+    "TaxableInvestmentSecuritiesAverageYield": {
+      "element": {
+        "name": "TaxableInvestmentSecuritiesAverageYield",
+        "id": "srt_TaxableInvestmentSecuritiesAverageYield",
+        "type": "dtr-types:percentItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Taxable Investment Securities, Average Yield"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ShortTermInvestmentsOtherAverageYield": {
+      "element": {
+        "name": "ShortTermInvestmentsOtherAverageYield",
+        "id": "srt_ShortTermInvestmentsOtherAverageYield",
+        "type": "dtr-types:percentItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Short-Term Investments, Other, Average Yield"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "InterestEarningAssetsAverageYield": {
+      "element": {
+        "name": "InterestEarningAssetsAverageYield",
+        "id": "srt_InterestEarningAssetsAverageYield",
+        "type": "dtr-types:percentItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest-Earning Assets, Average Yield"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(4)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "InterestEarningAssetsNetYield": {
+      "element": {
+        "name": "InterestEarningAssetsNetYield",
+        "id": "srt_InterestEarningAssetsNetYield",
+        "type": "dtr-types:percentItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest-Earning Assets, Net Yield"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(5)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DistributionOfAssetsLiabilitiesAndStockholdersEquityTextBlock": {
+      "element": {
+        "name": "DistributionOfAssetsLiabilitiesAndStockholdersEquityTextBlock",
+        "id": "srt_DistributionOfAssetsLiabilitiesAndStockholdersEquityTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Distribution of Assets, Liabilities and Stockholders' Equity [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(Instruction 4)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(Instruction 1)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "DistributionOfAssetsLiabilitiesAndStockholdersEquityTextBlock",
+          "to": "DistributionOfAssetsLiabilitiesAndStockholdersEquityTableTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DistributionOfAssetsLiabilitiesAndStockholdersEquityTableTextBlock": {
+      "element": {
+        "name": "DistributionOfAssetsLiabilitiesAndStockholdersEquityTableTextBlock",
+        "id": "srt_DistributionOfAssetsLiabilitiesAndStockholdersEquityTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Distribution of Assets, Liabilities and Stockholders' Equity [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(1)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(3)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(4)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(5)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "DistributionOfAssetsLiabilitiesAndStockholdersEquityTableTextBlock",
+          "to": "DistributionOfAssetsLiabilitiesAndStockholdersEquityTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DistributionOfAssetsLiabilitiesAndStockholdersEquityTable": {
+      "element": {
+        "name": "DistributionOfAssetsLiabilitiesAndStockholdersEquityTable",
+        "id": "srt_DistributionOfAssetsLiabilitiesAndStockholdersEquityTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Distribution of Assets, Liabilities and Stockholders' Equity [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(1)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(3)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "DistributionOfAssetsLiabilitiesAndStockholdersEquityTable",
+          "to": "DistributionOfAssetsLiabilitiesAndStockholdersEquityLineItems",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "InterestEarningAssetAndInterestBearingLiabilityInterestChangeInVolumeMember": {
+      "element": {
+        "name": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeInVolumeMember",
+        "id": "srt_InterestEarningAssetAndInterestBearingLiabilityInterestChangeInVolumeMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest-Earning Asset and Interest-Bearing Liability, Interest, Change in Volume [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(i)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "InterestEarningAssetAndInterestBearingLiabilityInterestChangeInRateMember": {
+      "element": {
+        "name": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeInRateMember",
+        "id": "srt_InterestEarningAssetAndInterestBearingLiabilityInterestChangeInRateMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest-Earning Asset and Interest-Bearing Liability, Interest, Change in Rate [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(ii)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeAxis": {
+      "element": {
+        "name": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeAxis",
+        "id": "srt_InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest-Earning Asset and Interest-Bearing Liability, Interest, Change, Type [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(ii)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(i)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(iii)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeAxis",
+          "to": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeAxis",
+          "to": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftInterestRateAndInterestDifferentialAnalysisTable"
+        },
+        {
+          "from": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeAxis",
+          "to": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftInterestRateAndInterestDifferentialAnalysisTable"
+        }
+      ]
+    },
+    "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeDomain": {
+      "element": {
+        "name": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeDomain",
+        "id": "srt_InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest-Earning Asset and Interest-Bearing Liability, Interest, Change, Type [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(ii)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(i)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(iii)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeDomain",
+          "to": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeInVolumeMember",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeDomain",
+          "to": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeInRateMember",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeDomain",
+          "to": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeInVolumeMember",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftInterestRateAndInterestDifferentialAnalysisTable"
+        },
+        {
+          "from": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeTypeDomain",
+          "to": "InterestEarningAssetAndInterestBearingLiabilityInterestChangeInRateMember",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThriftInterestRateAndInterestDifferentialAnalysisTable"
+        }
+      ]
+    },
+    "NontaxableInvestmentSecuritiesAverageYield": {
+      "element": {
+        "name": "NontaxableInvestmentSecuritiesAverageYield",
+        "id": "srt_NontaxableInvestmentSecuritiesAverageYield",
+        "type": "dtr-types:percentItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Nontaxable Investment Securities, Average Yield"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "b",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SafeguardingLiabilityPlatformOperatorCryptoAsset": {
+      "element": {
+        "name": "SafeguardingLiabilityPlatformOperatorCryptoAsset",
+        "id": "srt_SafeguardingLiabilityPlatformOperatorCryptoAsset",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Safeguarding Liability, Platform Operator, Crypto Asset"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 1",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SafeguardingAssetPlatformOperatorCryptoAsset": {
+      "element": {
+        "name": "SafeguardingAssetPlatformOperatorCryptoAsset",
+        "id": "srt_SafeguardingAssetPlatformOperatorCryptoAsset",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Safeguarding Asset, Platform Operator, Crypto Asset"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 1",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetTextBlock": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetTextBlock",
+        "id": "srt_PlatformOperatorCryptoAssetTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "PlatformOperatorCryptoAssetTextBlock",
+          "to": "PlatformOperatorCryptoAssetPolicyTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetLineItems": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetLineItems",
+        "id": "srt_PlatformOperatorCryptoAssetLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "PlatformOperatorCryptoAssetHeldForUser",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "PlatformOperatorCryptoAssetCryptographicKeyInformationExtensibleEnumeration",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "PlatformOperatorCryptoAssetInternalRecordkeepingExtensibleEnumeration",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "PlatformOperatorCryptoAssetSecureAndProtectFromLossExtensibleEnumeration",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "FinancialInstrumentGlobalIdentifierFigi",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "SafeguardingAssetPlatformOperatorCryptoAsset",
+          "order": 60.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "SafeguardingLiabilityPlatformOperatorCryptoAsset",
+          "order": 70.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "PlatformOperatorCryptoAssetTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "PlatformOperatorCryptoAssetHeldForUser",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "PlatformOperatorCryptoAssetCryptographicKeyInformationExtensibleEnumeration",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "PlatformOperatorCryptoAssetInternalRecordkeepingExtensibleEnumeration",
+          "order": 4.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "PlatformOperatorCryptoAssetSecureAndProtectFromLossExtensibleEnumeration",
+          "order": 5.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "FinancialInstrumentGlobalIdentifierFigi",
+          "order": 6.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "SafeguardingAssetPlatformOperatorCryptoAsset",
+          "order": 7.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetLineItems",
+          "to": "SafeguardingLiabilityPlatformOperatorCryptoAsset",
+          "order": 8.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        }
+      ]
+    },
+    "PlatformOperatorCryptoAssetTableTextBlock": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetTableTextBlock",
+        "id": "srt_PlatformOperatorCryptoAssetTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "PlatformOperatorCryptoAssetTableTextBlock",
+          "to": "PlatformOperatorCryptoAssetTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetTable": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetTable",
+        "id": "srt_PlatformOperatorCryptoAssetTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset [Table]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "PlatformOperatorCryptoAssetTable",
+          "to": "CryptoAssetAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        },
+        {
+          "from": "PlatformOperatorCryptoAssetTable",
+          "to": "PlatformOperatorCryptoAssetLineItems",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "PlatformOperatorCryptoAssetTable",
+          "to": "CryptoAssetAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        }
+      ]
+    },
+    "CryptoAssetAxis": {
+      "element": {
+        "name": "CryptoAssetAxis",
+        "id": "srt_CryptoAssetAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Crypto Asset [Axis]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "CryptoAssetAxis",
+          "to": "CryptoAssetDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "CryptoAssetAxis",
+          "to": "CryptoAssetDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        },
+        {
+          "from": "CryptoAssetAxis",
+          "to": "CryptoAssetDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        }
+      ]
+    },
+    "CryptoAssetDomain": {
+      "element": {
+        "name": "CryptoAssetDomain",
+        "id": "srt_CryptoAssetDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Crypto Asset [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "CryptoAssetDomain",
+          "to": "UseNameOfCryptoAssetAsValueForMemberUnderCryptoAssetDomainGuidance",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        },
+        {
+          "from": "CryptoAssetDomain",
+          "to": "CryptoAssetOtherMember",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "CryptoAssetDomain",
+          "to": "CryptoAssetOtherMember",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        }
+      ]
+    },
+    "CryptoAssetOtherMember": {
+      "element": {
+        "name": "CryptoAssetOtherMember",
+        "id": "srt_CryptoAssetOtherMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Crypto Asset, Other [Member]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetCryptographicKeyInformationExtensibleEnumeration": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetCryptographicKeyInformationExtensibleEnumeration",
+        "id": "srt_PlatformOperatorCryptoAssetCryptographicKeyInformationExtensibleEnumeration",
+        "type": "enum2:enumerationSetItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset, Cryptographic Key Information, Party [Extensible Enumeration]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetInternalRecordkeepingExtensibleEnumeration": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetInternalRecordkeepingExtensibleEnumeration",
+        "id": "srt_PlatformOperatorCryptoAssetInternalRecordkeepingExtensibleEnumeration",
+        "type": "enum2:enumerationSetItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset, Internal Recordkeeping, Party [Extensible Enumeration]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetSecureAndProtectFromLossExtensibleEnumeration": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetSecureAndProtectFromLossExtensibleEnumeration",
+        "id": "srt_PlatformOperatorCryptoAssetSecureAndProtectFromLossExtensibleEnumeration",
+        "type": "enum2:enumerationSetItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset, Secure and Protect from Loss, Party [Extensible Enumeration]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetAgentMember": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetAgentMember",
+        "id": "srt_PlatformOperatorCryptoAssetAgentMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset, Agent [Member]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetEntityMember": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetEntityMember",
+        "id": "srt_PlatformOperatorCryptoAssetEntityMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset, Entity [Member]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetThirdPartyMember": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetThirdPartyMember",
+        "id": "srt_PlatformOperatorCryptoAssetThirdPartyMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset, Third Party [Member]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetPolicyTextBlock": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetPolicyTextBlock",
+        "id": "srt_PlatformOperatorCryptoAssetPolicyTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset [Policy Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "PlatformOperatorCryptoAssetPolicyTextBlock",
+          "to": "PlatformOperatorCryptoAssetTableTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetHeldForUser": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetHeldForUser",
+        "id": "srt_PlatformOperatorCryptoAssetHeldForUser",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "debit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset, Held-for-User"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "PlatformOperatorCryptoAssetHeldForUser",
+          "to": "PlatformOperatorCryptoAssetExtensibleEnumeration",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "PlatformOperatorCryptoAssetHeldForUser",
+          "to": "PlatformOperatorCryptoAssetExtensibleEnumeration",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilitiesPlatformOperatorCryptoAssetTable"
+        }
+      ]
+    },
+    "PlatformOperatorCryptoAssetAbstract": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetAbstract",
+        "id": "srt_PlatformOperatorCryptoAssetAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset [Abstract]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "PlatformOperatorCryptoAssetAbstract",
+          "to": "PlatformOperatorCryptoAssetTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/OtherLiabilities"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetExtensibleEnumeration": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetExtensibleEnumeration",
+        "id": "srt_PlatformOperatorCryptoAssetExtensibleEnumeration",
+        "type": "enum2:enumerationSetItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset [Extensible Enumeration]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetPlatformUserMember": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetPlatformUserMember",
+        "id": "srt_PlatformOperatorCryptoAssetPlatformUserMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset, Platform User [Member]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "UseNameOfCryptoAssetAsValueForMemberUnderCryptoAssetDomainGuidance": {
+      "element": {
+        "name": "UseNameOfCryptoAssetAsValueForMemberUnderCryptoAssetDomainGuidance",
+        "id": "srt_UseNameOfCryptoAssetAsValueForMemberUnderCryptoAssetDomainGuidance",
+        "type": "dtr-types:guidanceItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Use name of crypto asset as value for [Member] under Crypto Asset [Domain] [Guidance]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "PlatformOperatorCryptoAssetResponsiblePartyDomain": {
+      "element": {
+        "name": "PlatformOperatorCryptoAssetResponsiblePartyDomain",
+        "id": "srt_PlatformOperatorCryptoAssetResponsiblePartyDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Platform Operator, Crypto Asset, Responsible Party [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantNameDomain": {
+      "element": {
+        "name": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantNameDomain",
+        "id": "srt_SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantNameDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriter, Affiliated Registrant, Name [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantSeparateFiling": {
+      "element": {
+        "name": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantSeparateFiling",
+        "id": "srt_SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantSeparateFiling",
+        "type": "xbrli:booleanItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriter, Affiliated Registrant, Separate Filing [true false]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantOmittedInformation": {
+      "element": {
+        "name": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantOmittedInformation",
+        "id": "srt_SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantOmittedInformation",
+        "type": "xbrli:booleanItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriter, Affiliated Registrant, Omitted Information [true false]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantNameExtensibleEnumeration": {
+      "element": {
+        "name": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantNameExtensibleEnumeration",
+        "id": "srt_SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantNameExtensibleEnumeration",
+        "type": "enum2:enumerationSetItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriter, Affiliated Registrant, Name [Extensible Enumeration]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantOtherMember": {
+      "element": {
+        "name": "SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantOtherMember",
+        "id": "srt_SecSchedule1218SupplementalInformationPropertyCasualtyInsuranceUnderwritersAffiliatedRegistrantOtherMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-18, Supplemental Information, Property-Casualty Insurance Underwriter, Affiliated Registrant, Other [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "18",
+            "Paragraph": "Column A",
+            "Subparagraph": "(c)",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePaymentTermsDomain": {
+      "element": {
+        "name": "SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePaymentTermsDomain",
+        "id": "srt_SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePaymentTermsDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Company, Investment in Mortgage Loan on Real Estate, Payment Terms [Domain]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePaymentTermsLevelMember": {
+      "element": {
+        "name": "SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePaymentTermsLevelMember",
+        "id": "srt_SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePaymentTermsLevelMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Company, Investment in Mortgage Loan on Real Estate, Payment Terms, Level [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePaymentTermsVaryingMember": {
+      "element": {
+        "name": "SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePaymentTermsVaryingMember",
+        "id": "srt_SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePaymentTermsVaryingMember",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Company, Investment in Mortgage Loan on Real Estate, Payment Terms, Varying [Member]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePeriodicPaymentTermsExtensibleEnumeration": {
+      "element": {
+        "name": "SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePeriodicPaymentTermsExtensibleEnumeration",
+        "id": "srt_SecSchedule1229RealEstateCompanyInvestmentInMortgageLoanOnRealEstatePeriodicPaymentTermsExtensibleEnumeration",
+        "type": "enum2:enumerationSetItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-29, Real Estate Company, Investment in Mortgage Loan on Real Estate, Payment Terms [Extensible Enumeration]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "29",
+            "Paragraph": "Column D",
+            "Footnote": "5",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

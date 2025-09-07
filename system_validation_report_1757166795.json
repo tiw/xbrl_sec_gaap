@@ -1,0 +1,74 @@
+{
+  "timestamp": 1757166795.288096,
+  "validation_duration": 0.5094442367553711,
+  "component_tests": {
+    "xml_parser": {
+      "status": "fail",
+      "error": "'XMLParser' object has no attribute 'parse_string'"
+    },
+    "concept_extractor": {
+      "status": "fail",
+      "error": "'MockData' object has no attribute 'target_namespace'"
+    },
+    "label_processor": {
+      "status": "fail",
+      "error": "'LabelProcessor' object has no attribute 'process_labels'"
+    },
+    "concept_classifier": {
+      "status": "fail",
+      "details": "Concept classification functionality verified"
+    },
+    "relationship_builder": {
+      "status": "pass",
+      "details": "relationship_builder instantiated successfully"
+    },
+    "hierarchy_manager": {
+      "status": "pass",
+      "details": "hierarchy_manager instantiated successfully"
+    },
+    "semantic_indexer": {
+      "status": "pass",
+      "details": "semantic_indexer instantiated successfully"
+    },
+    "query_parser": {
+      "status": "pass",
+      "details": "query_parser instantiated successfully"
+    },
+    "search_engine": {
+      "status": "pass",
+      "details": "search_engine instantiated successfully"
+    },
+    "query_engine": {
+      "status": "fail",
+      "error": "QueryEngine.__init__() missing 1 required positional argument: 'db'"
+    },
+    "cache_manager": {
+      "status": "pass",
+      "details": "cache_manager instantiated successfully"
+    },
+    "version_manager": {
+      "status": "pass",
+      "details": "version_manager instantiated successfully"
+    },
+    "export_manager": {
+      "status": "fail",
+      "error": "ExportManager.__init__() missing 1 required positional argument: 'db'"
+    }
+  },
+  "integration_tests": {
+    "pipeline_test": {
+      "status": "fail",
+      "error": "'XMLParser' object has no attribute 'parse_string'"
+    },
+    "api_integration": {
+      "status": "fail",
+      "error": "invalid syntax (models.py, line 546)"
+    }
+  },
+  "performance_tests": {},
+  "stress_tests": {},
+  "optimization_results": [],
+  "overall_status": "failed",
+  "recommendations": [],
+  "error": "'PerformanceMonitor' object has no attribute 'get_metrics'"
+}

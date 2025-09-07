@@ -1,0 +1,1481 @@
+{
+  "theme": "disclosure",
+  "taxonomy": "srt-2025",
+  "concept_count": 32,
+  "concepts": {
+    "RealEstateOtherDisclosures": {
+      "element": {
+        "name": "RealEstateOtherDisclosures",
+        "id": "srt_RealEstateOtherDisclosures",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate, Noncash Transaction, Description"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfDevelopmentWellsDrilledTextBlock": {
+      "element": {
+        "name": "ScheduleOfDevelopmentWellsDrilledTextBlock",
+        "id": "srt_ScheduleOfDevelopmentWellsDrilledTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Development Well Drilled [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1205",
+            "Paragraph": "a",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfDevelopmentWellsDrilledTextBlock",
+          "to": "DevelopmentWellsDrilledTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfExploratoryWellsDrilledTextBlock": {
+      "element": {
+        "name": "ScheduleOfExploratoryWellsDrilledTextBlock",
+        "id": "srt_ScheduleOfExploratoryWellsDrilledTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Exploratory Well Drilled [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1205",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfExploratoryWellsDrilledTextBlock",
+          "to": "ExploratoryWellsDrilledTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfGasAndOilAcreageTextBlock": {
+      "element": {
+        "name": "ScheduleOfGasAndOilAcreageTextBlock",
+        "id": "srt_ScheduleOfGasAndOilAcreageTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Acreage [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1208",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1208",
+            "Paragraph": "b",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfGasAndOilAcreageTextBlock",
+          "to": "GasAndOilAcreageTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "OilAndGasDeliveryCommitmentsAndContractsDisclosureTextBlock": {
+      "element": {
+        "name": "OilAndGasDeliveryCommitmentsAndContractsDisclosureTextBlock",
+        "id": "srt_OilAndGasDeliveryCommitmentsAndContractsDisclosureTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Delivery Commitment [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1207",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "OilAndGasDeliveryCommitmentsAndContractsDisclosureTextBlock",
+          "to": "OilAndGasDeliveryCommitmentsAndContractsTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfProductiveWellsTextBlock": {
+      "element": {
+        "name": "ScheduleOfProductiveWellsTextBlock",
+        "id": "srt_ScheduleOfProductiveWellsTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Productive Well [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1208",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfProductiveWellsTextBlock",
+          "to": "ProductiveWellsTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfProvedDevelopedAndUndevelopedOilAndGasReserveQuantitiesTextBlock": {
+      "element": {
+        "name": "ScheduleOfProvedDevelopedAndUndevelopedOilAndGasReserveQuantitiesTextBlock",
+        "id": "srt_ScheduleOfProvedDevelopedAndUndevelopedOilAndGasReserveQuantitiesTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Proved Reserve, Quantity [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfProvedDevelopedAndUndevelopedOilAndGasReserveQuantitiesTextBlock",
+          "to": "ProvedDevelopedAndUndevelopedOilAndGasReserveQuantitiesTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfValuationAndQualifyingAccountsDisclosureTextBlock": {
+      "element": {
+        "name": "ScheduleOfValuationAndQualifyingAccountsDisclosureTextBlock",
+        "id": "srt_ScheduleOfValuationAndQualifyingAccountsDisclosureTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-09, Schedule of Valuation and Qualifying Accounts Disclosure [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfValuationAndQualifyingAccountsDisclosureTextBlock",
+          "to": "ValuationAndQualifyingAccountsDisclosureTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-09ValuationAndQualifyingAccounts"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SupplementalScheduleOfReinsurancePremiumsForInsuranceCompaniesTextBlock": {
+      "element": {
+        "name": "SupplementalScheduleOfReinsurancePremiumsForInsuranceCompaniesTextBlock",
+        "id": "srt_SupplementalScheduleOfReinsurancePremiumsForInsuranceCompaniesTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-17, Insurance Companies, Reinsurance [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "17",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "SupplementalScheduleOfReinsurancePremiumsForInsuranceCompaniesTextBlock",
+          "to": "ReinsurancePremiumsForInsuranceCompaniesByProductSegmentTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-17Reinsurance"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SupplementaryInsuranceInformationForInsuranceCompaniesDisclosureTextBlock": {
+      "element": {
+        "name": "SupplementaryInsuranceInformationForInsuranceCompaniesDisclosureTextBlock",
+        "id": "srt_SupplementaryInsuranceInformationForInsuranceCompaniesDisclosureTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-16, Insurance Companies, Supplementary Insurance Information, Disclosure [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column J",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "16",
+            "Paragraph": "Column G",
+            "Footnote": "3",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "SupplementaryInsuranceInformationForInsuranceCompaniesDisclosureTextBlock",
+          "to": "SupplementaryInsuranceInformationBySegmentTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-16SupplementaryInsuranceInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ValuationAndQualifyingAccountsDisclosureLineItems": {
+      "element": {
+        "name": "ValuationAndQualifyingAccountsDisclosureLineItems",
+        "id": "srt_ValuationAndQualifyingAccountsDisclosureLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-09, Valuation and Qualifying Accounts Disclosure [Line Items]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Paragraph": "Column C",
+            "Subparagraph": "(1)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Paragraph": "Column C",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "ValuationAndQualifyingAccountsDisclosureLineItems",
+          "to": "ValuationAndQualifyingAccountsDisclosureTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-09ValuationAndQualifyingAccountsValuationAndQualifyingAccountsDisclosureTable"
+        }
+      ]
+    },
+    "ValuationAndQualifyingAccountsDisclosureTable": {
+      "element": {
+        "name": "ValuationAndQualifyingAccountsDisclosureTable",
+        "id": "srt_ValuationAndQualifyingAccountsDisclosureTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-09, Valuation and Qualifying Accounts Disclosure [Table]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Paragraph": "Column E",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Paragraph": "Column D",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Paragraph": "Column C",
+            "Subparagraph": "(1)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Paragraph": "Column C",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "09",
+            "Paragraph": "Column B",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ValuationAndQualifyingAccountsDisclosureTable",
+          "to": "ValuationAndQualifyingAccountsDisclosureLineItems",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-09ValuationAndQualifyingAccounts"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfOilAndGasInProcessActivitiesTextBlock": {
+      "element": {
+        "name": "ScheduleOfOilAndGasInProcessActivitiesTextBlock",
+        "id": "srt_ScheduleOfOilAndGasInProcessActivitiesTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Oil and Gas, Present Activity [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1206",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfOilAndGasInProcessActivitiesTextBlock",
+          "to": "OilAndGasInProcessActivitiesTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/ExtractiveIndustries"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MinimumFinancialRequirementsForFuturesCommissionMerchantsUnderCommodityExchangeActTextBlock": {
+      "element": {
+        "name": "MinimumFinancialRequirementsForFuturesCommissionMerchantsUnderCommodityExchangeActTextBlock",
+        "id": "srt_MinimumFinancialRequirementsForFuturesCommissionMerchantsUnderCommodityExchangeActTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Futures Commission Merchant, Minimum Financial Requirement [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "CFTC Regulation",
+            "Number": "1",
+            "Section": "17",
+            "Publisher": "CFTC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "MinimumFinancialRequirementsForFuturesCommissionMerchantsUnderCommodityExchangeActTextBlock",
+          "to": "DescriptionOfNetCapitalRequirementsUnderCommodityExchangeAct",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "MinimumFinancialRequirementsForFuturesCommissionMerchantsUnderCommodityExchangeActTextBlock",
+          "to": "NetCapitalExcessShortageUnderCommodityExchangeActAbstract",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "CondensedFinancialInformationOfParentCompanyOnlyDisclosureAbstract": {
+      "element": {
+        "name": "CondensedFinancialInformationOfParentCompanyOnlyDisclosureAbstract",
+        "id": "srt_CondensedFinancialInformationOfParentCompanyOnlyDisclosureAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Financial Information Disclosure [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "CondensedFinancialInformationOfParentCompanyOnlyDisclosureAbstract",
+          "to": "CondensedFinancialStatementsTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedFinancialInformationOfParentCompanyOnlyDisclosureAbstract",
+          "to": "ContractualObligationFiscalYearMaturityScheduleTableTextBlock",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfCondensedFinancialStatementsTableTextBlock": {
+      "element": {
+        "name": "ScheduleOfCondensedFinancialStatementsTableTextBlock",
+        "id": "srt_ScheduleOfCondensedFinancialStatementsTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Financial Statements [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfCondensedFinancialStatementsTableTextBlock",
+          "to": "ScheduleOfCondensedFinancialStatementsTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "CondensedFinancialStatementsTextBlock": {
+      "element": {
+        "name": "CondensedFinancialStatementsTextBlock",
+        "id": "srt_CondensedFinancialStatementsTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Financial Statements [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "CondensedFinancialStatementsTextBlock",
+          "to": "ScheduleOfCondensedFinancialStatementsTableTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedFinancialStatementsTextBlock",
+          "to": "ScheduleOfCondensedBalanceSheetTableTextBlock",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedFinancialStatementsTextBlock",
+          "to": "ScheduleOfCondensedIncomeStatementTableTextBlock",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedFinancialStatementsTextBlock",
+          "to": "CondensedStatementOfComprehensiveIncomeTableTextBlock",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedFinancialStatementsTextBlock",
+          "to": "ScheduleOfCondensedCashFlowStatementTableTextBlock",
+          "order": 50.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedFinancialStatementsTextBlock",
+          "to": "DescriptionOfMaterialContingenciesOfParentCompany",
+          "order": 60.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedFinancialStatementsTextBlock",
+          "to": "DescriptionOfSignificantProvisionsOfLongTermObligationsOfParentCompany",
+          "order": 70.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedFinancialStatementsTextBlock",
+          "to": "DescriptionOfMandatoryDividendOrRedemptionProvisionsOfRedeemableStockOfParentCompany",
+          "order": 80.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        },
+        {
+          "from": "CondensedFinancialStatementsTextBlock",
+          "to": "DescriptionOfGuaranteesGivenByParentCompany",
+          "order": 90.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ScheduleOfCondensedBalanceSheetTableTextBlock": {
+      "element": {
+        "name": "ScheduleOfCondensedBalanceSheetTableTextBlock",
+        "id": "srt_ScheduleOfCondensedBalanceSheetTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Condensed Balance Sheet [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ScheduleOfCondensedBalanceSheetTableTextBlock",
+          "to": "CondensedBalanceSheetStatementTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECScheduleArticle12-04CondensedFinancialInformation"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ContractualObligationFiscalYearMaturityScheduleTableTextBlock": {
+      "element": {
+        "name": "ContractualObligationFiscalYearMaturityScheduleTableTextBlock",
+        "id": "srt_ContractualObligationFiscalYearMaturityScheduleTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Contractual Obligation, Fiscal Year Maturity [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Subparagraph": "(a)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SECScheduleIIIRealEstateTransactionsWithAffiliatesDisclosure": {
+      "element": {
+        "name": "SECScheduleIIIRealEstateTransactionsWithAffiliatesDisclosure",
+        "id": "srt_SECScheduleIIIRealEstateTransactionsWithAffiliatesDisclosure",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Schedule, 12-28, Real Estate Companies, Investment in Real Estate, Transaction with Affiliate, Description"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "28",
+            "Paragraph": "Column E",
+            "Footnote": "4",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "InterestRateAndInterestDifferentialAnalysisTextBlock": {
+      "element": {
+        "name": "InterestRateAndInterestDifferentialAnalysisTextBlock",
+        "id": "srt_InterestRateAndInterestDifferentialAnalysisTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest Rate and Interest Differential Analysis [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(3)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "InterestRateAndInterestDifferentialAnalysisTextBlock",
+          "to": "InterestRateAndInterestDifferentialAnalysisTableTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "InterestRateAndInterestDifferentialAnalysisTableTextBlock": {
+      "element": {
+        "name": "InterestRateAndInterestDifferentialAnalysisTableTextBlock",
+        "id": "srt_InterestRateAndInterestDifferentialAnalysisTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Interest Rate and Interest Differential Analysis [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(iii)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(ii)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(2)(i)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(1)(ii)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1402",
+            "Paragraph": "c",
+            "Subparagraph": "(1)(i)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "InterestRateAndInterestDifferentialAnalysisTableTextBlock",
+          "to": "InterestRateAndInterestDifferentialAnalysisTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FinancingReceivableBeforeAllowanceForCreditLossMaturityTextBlock": {
+      "element": {
+        "name": "FinancingReceivableBeforeAllowanceForCreditLossMaturityTextBlock",
+        "id": "srt_FinancingReceivableBeforeAllowanceForCreditLossMaturityTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Financing Receivable, before Allowance for Credit Loss, Maturity [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1404",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1404",
+            "Paragraph": "a",
+            "Subparagraph": "(Instruction 3)",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "FinancingReceivableBeforeAllowanceForCreditLossMaturityTextBlock",
+          "to": "FinancingReceivableBeforeAllowanceForCreditLossMaturityTableTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FinancingReceivableBeforeAllowanceForCreditLossMaturityTableTextBlock": {
+      "element": {
+        "name": "FinancingReceivableBeforeAllowanceForCreditLossMaturityTableTextBlock",
+        "id": "srt_FinancingReceivableBeforeAllowanceForCreditLossMaturityTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Financing Receivable, before Allowance for Credit Loss, Maturity [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1404",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1404",
+            "Paragraph": "b",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "FinancingReceivableBeforeAllowanceForCreditLossMaturityTableTextBlock",
+          "to": "FinancingReceivableBeforeAllowanceForCreditLossMaturityTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FinancingReceivableCreditRatioTextBlock": {
+      "element": {
+        "name": "FinancingReceivableCreditRatioTextBlock",
+        "id": "srt_FinancingReceivableCreditRatioTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Financing Receivable, Credit Ratio [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1405",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "FinancingReceivableCreditRatioTextBlock",
+          "to": "FinancingReceivableCreditRatioTableTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "FinancingReceivableCreditRatioTableTextBlock": {
+      "element": {
+        "name": "FinancingReceivableCreditRatioTableTextBlock",
+        "id": "srt_FinancingReceivableCreditRatioTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Financing Receivable, Credit Ratio [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1405",
+            "Paragraph": "c",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1405",
+            "Paragraph": "a",
+            "Subparagraph": "(1)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1405",
+            "Paragraph": "a",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1405",
+            "Paragraph": "a",
+            "Subparagraph": "(3)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-K (SK)",
+            "Number": "229",
+            "Section": "1405",
+            "Paragraph": "a",
+            "Subparagraph": "(4)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "FinancingReceivableCreditRatioTableTextBlock",
+          "to": "FinancingReceivableCreditRatioTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "SecDisclosureSecurityRegisteredOrBeingRegisteredAbstract": {
+      "element": {
+        "name": "SecDisclosureSecurityRegisteredOrBeingRegisteredAbstract",
+        "id": "srt_SecDisclosureSecurityRegisteredOrBeingRegisteredAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "SEC Disclosure, Security Registered or Being Registered [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "SecDisclosureSecurityRegisteredOrBeingRegisteredAbstract",
+          "to": "GuarantorAndIssuerGuaranteedSecurityAbstract",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECDisclosureSecurityRegisteredOrBeingRegistered"
+        },
+        {
+          "from": "SecDisclosureSecurityRegisteredOrBeingRegisteredAbstract",
+          "to": "AffiliateCollateralizedSecurityAbstract",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECDisclosureSecurityRegisteredOrBeingRegistered"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "GuarantorAndIssuerGuaranteedSecurityTextBlock": {
+      "element": {
+        "name": "GuarantorAndIssuerGuaranteedSecurityTextBlock",
+        "id": "srt_GuarantorAndIssuerGuaranteedSecurityTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Guarantor and Issuer, Guaranteed Security [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(4)(iv)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(1)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(3)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(4)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(6)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "GuarantorAndIssuerGuaranteedSecurityTextBlock",
+          "to": "GuarantorAndIssuerGuaranteedSecurityTableTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECDisclosureSecurityRegisteredOrBeingRegistered"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "GuarantorAndIssuerGuaranteedSecurityTableTextBlock": {
+      "element": {
+        "name": "GuarantorAndIssuerGuaranteedSecurityTableTextBlock",
+        "id": "srt_GuarantorAndIssuerGuaranteedSecurityTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Guarantor and Issuer, Guaranteed Security [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "01",
+            "Paragraph": "a",
+            "Subparagraph": "(4)(i)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "GuarantorAndIssuerGuaranteedSecurityTableTextBlock",
+          "to": "GuarantorAndIssuerGuaranteedSecurityTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECDisclosureSecurityRegisteredOrBeingRegistered"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "AffiliateCollateralizedSecurityTextBlock": {
+      "element": {
+        "name": "AffiliateCollateralizedSecurityTextBlock",
+        "id": "srt_AffiliateCollateralizedSecurityTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Affiliate, Collateralized Security [Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "02",
+            "Paragraph": "a",
+            "Subparagraph": "(4)(iv)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "02",
+            "Paragraph": "a",
+            "Subparagraph": "(1)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "02",
+            "Paragraph": "a",
+            "Subparagraph": "(2)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "02",
+            "Paragraph": "a",
+            "Subparagraph": "(3)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "02",
+            "Paragraph": "a",
+            "Subparagraph": "(4)",
+            "Publisher": "SEC"
+          },
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "02",
+            "Paragraph": "a",
+            "Subparagraph": "(6)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "AffiliateCollateralizedSecurityTextBlock",
+          "to": "AffiliateCollateralizedSecurityTableTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECDisclosureSecurityRegisteredOrBeingRegistered"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "AffiliateCollateralizedSecurityTableTextBlock": {
+      "element": {
+        "name": "AffiliateCollateralizedSecurityTableTextBlock",
+        "id": "srt_AffiliateCollateralizedSecurityTableTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Affiliate, Collateralized Security [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "13",
+            "Subsection": "02",
+            "Paragraph": "a",
+            "Subparagraph": "(4)(i)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "AffiliateCollateralizedSecurityTableTextBlock",
+          "to": "AffiliateCollateralizedSecurityTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SECDisclosureSecurityRegisteredOrBeingRegistered"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "StatisticalDisclosureForBanksAbstract": {
+      "element": {
+        "name": "StatisticalDisclosureForBanksAbstract",
+        "id": "srt_StatisticalDisclosureForBanksAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Statistical Disclosure for Banks [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "StatisticalDisclosureForBanksAbstract",
+          "to": "DistributionOfAssetsLiabilitiesAndStockholdersEquityTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "StatisticalDisclosureForBanksAbstract",
+          "to": "FinancingReceivableBeforeAllowanceForCreditLossMaturityTextBlock",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "StatisticalDisclosureForBanksAbstract",
+          "to": "FinancingReceivableCreditRatioTextBlock",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        },
+        {
+          "from": "StatisticalDisclosureForBanksAbstract",
+          "to": "InterestRateAndInterestDifferentialAnalysisTextBlock",
+          "order": 40.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBankingAndThrift"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

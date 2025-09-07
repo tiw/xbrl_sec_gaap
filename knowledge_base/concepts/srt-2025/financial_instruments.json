@@ -1,0 +1,37 @@
+{
+  "theme": "financial_instruments",
+  "taxonomy": "srt-2025",
+  "concept_count": 1,
+  "concepts": {
+    "FinancialInstrumentGlobalIdentifierFigi": {
+      "element": {
+        "name": "FinancialInstrumentGlobalIdentifierFigi",
+        "id": "srt_FinancialInstrumentGlobalIdentifierFigi",
+        "type": "srt-types:financialInstrumentGlobalIdentifierItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Financial Instrument Global Identifier (FIGI)"
+        },
+        "references": [
+          {
+            "Name": "Staff Accounting Bulletin (SAB)",
+            "Number": "Topic 5",
+            "Section": "FF",
+            "Paragraph": "Question 2",
+            "Publisher": "SEC"
+          },
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    }
+  }
+}

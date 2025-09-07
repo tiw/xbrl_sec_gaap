@@ -1,0 +1,1115 @@
+{
+  "theme": "equity",
+  "taxonomy": "srt-2025",
+  "concept_count": 32,
+  "concepts": {
+    "AlternativeExcessNetCapital": {
+      "element": {
+        "name": "AlternativeExcessNetCapital",
+        "id": "srt_AlternativeExcessNetCapital",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Broker-Dealer, Excess Net Capital, Alternative Standard, Total"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "CapitalRequirementOfConsolidatedBrokerDealerSubsidiaryElectingAlternativeMethod": {
+      "element": {
+        "name": "CapitalRequirementOfConsolidatedBrokerDealerSubsidiaryElectingAlternativeMethod",
+        "id": "srt_CapitalRequirementOfConsolidatedBrokerDealerSubsidiaryElectingAlternativeMethod",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Minimum Net Capital Required, Broker-Dealer Subsidiary, Alternative Standard"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ComputationOfNetCapitalRequirementAlternativeStandardAbstract": {
+      "element": {
+        "name": "ComputationOfNetCapitalRequirementAlternativeStandardAbstract",
+        "id": "srt_ComputationOfNetCapitalRequirementAlternativeStandardAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Net Capital Requirement, Alternative Standard [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "ComputationOfNetCapitalRequirementAlternativeStandardAbstract",
+          "to": "AlternativeExcessNetCapitalAbstract",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "ComputationOfNetCapitalRequirementAlternativeStandardAbstract",
+          "to": "NetCapitalInExcessOfFivePercentOfDebitItems",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "RegulatoryCapitalRequirementsAbstract": {
+      "element": {
+        "name": "RegulatoryCapitalRequirementsAbstract",
+        "id": "srt_RegulatoryCapitalRequirementsAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Net Capital Requirement, SEC Regulation [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "RegulatoryCapitalRequirementsAbstract",
+          "to": "ComputationOfNetCapitalUnderSecuritiesAndExchangeCommissionRegulationTextBlock",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "RegulatoryCapitalRequirementsAbstract",
+          "to": "MinimumFinancialRequirementsForFuturesCommissionMerchantsUnderCommodityExchangeActTextBlock",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ComputationOfNetCapitalUnderSecuritiesAndExchangeCommissionRegulationTextBlock": {
+      "element": {
+        "name": "ComputationOfNetCapitalUnderSecuritiesAndExchangeCommissionRegulationTextBlock",
+        "id": "srt_ComputationOfNetCapitalUnderSecuritiesAndExchangeCommissionRegulationTextBlock",
+        "type": "dtr-types:textBlockItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Net Capital Requirement, SEC Regulation [Table Text Block]"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ComputationOfNetCapitalUnderSecuritiesAndExchangeCommissionRegulationTextBlock",
+          "to": "ExcessNetCapitalAt1500PercentAbstract",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "ComputationOfNetCapitalUnderSecuritiesAndExchangeCommissionRegulationTextBlock",
+          "to": "ComputationOfNetCapitalRequirementAlternativeStandardAbstract",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DescriptionOfMandatoryDividendOrRedemptionProvisionsOfRedeemableStockOfParentCompany": {
+      "element": {
+        "name": "DescriptionOfMandatoryDividendOrRedemptionProvisionsOfRedeemableStockOfParentCompany",
+        "id": "srt_DescriptionOfMandatoryDividendOrRedemptionProvisionsOfRedeemableStockOfParentCompany",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Description of Mandatory Dividend or Redemption Provisions of Redeemable Stock of Registrant"
+        },
+        "references": [
+          {
+            "Name": "Regulation S-X (SX)",
+            "Number": "210",
+            "Section": "12",
+            "Subsection": "04",
+            "Paragraph": "a",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "DescriptionOfNetCapitalRequirementsUnderCommodityExchangeAct": {
+      "element": {
+        "name": "DescriptionOfNetCapitalRequirementsUnderCommodityExchangeAct",
+        "id": "srt_DescriptionOfNetCapitalRequirementsUnderCommodityExchangeAct",
+        "type": "xbrli:stringItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Futures Commission Merchant, Net Capital Requirement, Description"
+        },
+        "references": [
+          {
+            "Name": "CFTC Regulation",
+            "Number": "1",
+            "Section": "17",
+            "Publisher": "CFTC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "EquityMethodInvesteeNameDomain": {
+      "element": {
+        "name": "EquityMethodInvesteeNameDomain",
+        "id": "srt_EquityMethodInvesteeNameDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Investment, Name [Domain]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ExcessNetCapitalAt1500Percent": {
+      "element": {
+        "name": "ExcessNetCapitalAt1500Percent",
+        "id": "srt_ExcessNetCapitalAt1500Percent",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Broker-Dealer, Excess Net Capital, 1500 Percent, Aggregate Indebtedness Standard, Total"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "NetCapitalExcessShortageUnderCommodityExchangeAct": {
+      "element": {
+        "name": "NetCapitalExcessShortageUnderCommodityExchangeAct",
+        "id": "srt_NetCapitalExcessShortageUnderCommodityExchangeAct",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Futures Commission Merchant, Commodity Exchange Act, Excess Net Capital, Total"
+        },
+        "references": [
+          {
+            "Name": "CFTC Regulation",
+            "Number": "1",
+            "Section": "17",
+            "Paragraph": "a",
+            "Subparagraph": "(1)(i)",
+            "Publisher": "CFTC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MinimumNetCapitalRequiredAbstract": {
+      "element": {
+        "name": "MinimumNetCapitalRequiredAbstract",
+        "id": "srt_MinimumNetCapitalRequiredAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Minimum Net Capital Required, Aggregate Indebtedness Standard [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "MinimumNetCapitalRequiredAbstract",
+          "to": "MinimumNetCapitalRequiredForEntity1",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "MinimumNetCapitalRequiredAbstract",
+          "to": "MinimumNetCapitalRequiredForBrokerDealerSubsidiary1",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "MinimumNetCapitalRequiredAbstract",
+          "to": "MinimumNetCapitalRequired1",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "NetCapital": {
+      "element": {
+        "name": "NetCapital",
+        "id": "srt_NetCapital",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Net Capital"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [
+        {
+          "from": "NetCapital",
+          "to": "AlternativeExcessNetCapital",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "NetCapital",
+          "to": "AlternativeNetCapitalRequirement1",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "NetCapital",
+          "to": "ExcessNetCapitalAt1500Percent",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers",
+          "weight": 1.0
+        },
+        {
+          "from": "NetCapital",
+          "to": "MinimumNetCapitalRequired1",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers",
+          "weight": 1.0
+        }
+      ],
+      "definition_relationships": []
+    },
+    "NetCapitalInExcessOfFivePercentOfDebitItems": {
+      "element": {
+        "name": "NetCapitalInExcessOfFivePercentOfDebitItems",
+        "id": "srt_NetCapitalInExcessOfFivePercentOfDebitItems",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Net Capital, Excess of 5 Percent of Debit Items, Alternative Standard"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "AlternativeNetCapitalRequirementAbstract": {
+      "element": {
+        "name": "AlternativeNetCapitalRequirementAbstract",
+        "id": "srt_AlternativeNetCapitalRequirementAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Minimum Net Capital Required, Alternative Standard [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "AlternativeNetCapitalRequirementAbstract",
+          "to": "TwoPercentOfDebitItems",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "AlternativeNetCapitalRequirementAbstract",
+          "to": "CapitalRequirementOfConsolidatedBrokerDealerSubsidiaryElectingAlternativeMethod",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "AlternativeNetCapitalRequirementAbstract",
+          "to": "AlternativeNetCapitalRequirement1",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "AlternativeExcessNetCapitalAbstract": {
+      "element": {
+        "name": "AlternativeExcessNetCapitalAbstract",
+        "id": "srt_AlternativeExcessNetCapitalAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Excess Net Capital, Alternative Standard [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "AlternativeExcessNetCapitalAbstract",
+          "to": "AlternativeNetCapitalRequirementAbstract",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "AlternativeExcessNetCapitalAbstract",
+          "to": "NetCapital",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "AlternativeExcessNetCapitalAbstract",
+          "to": "AlternativeExcessNetCapital",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ExcessNetCapitalAt1500PercentAbstract": {
+      "element": {
+        "name": "ExcessNetCapitalAt1500PercentAbstract",
+        "id": "srt_ExcessNetCapitalAt1500PercentAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Excess Net Capital, 1500 Percent, Aggregate Indebtedness Standard [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "ExcessNetCapitalAt1500PercentAbstract",
+          "to": "NetCapital",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "ExcessNetCapitalAt1500PercentAbstract",
+          "to": "MinimumNetCapitalRequiredAbstract",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "ExcessNetCapitalAt1500PercentAbstract",
+          "to": "ExcessNetCapitalAt1500Percent",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "NetCapitalExcessShortageUnderCommodityExchangeActAbstract": {
+      "element": {
+        "name": "NetCapitalExcessShortageUnderCommodityExchangeActAbstract",
+        "id": "srt_NetCapitalExcessShortageUnderCommodityExchangeActAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Futures Commission Merchant, Commodity Exchange Act, Excess Net Capital [Abstract]"
+        },
+        "references": []
+      },
+      "presentation_relationships": [
+        {
+          "from": "NetCapitalExcessShortageUnderCommodityExchangeActAbstract",
+          "to": "NetCapitalUnderCommodityExchangeActComputation",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "NetCapitalExcessShortageUnderCommodityExchangeActAbstract",
+          "to": "RequiredNetCapitalUnderCommodityExchangeAct1",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        },
+        {
+          "from": "NetCapitalExcessShortageUnderCommodityExchangeActAbstract",
+          "to": "NetCapitalExcessShortageUnderCommodityExchangeAct",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "NetCapitalUnderCommodityExchangeActComputation": {
+      "element": {
+        "name": "NetCapitalUnderCommodityExchangeActComputation",
+        "id": "srt_NetCapitalUnderCommodityExchangeActComputation",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Futures Commission Merchant, Commodity Exchange Act, Adjusted Net Capital"
+        },
+        "references": [
+          {
+            "Name": "CFTC Regulation",
+            "Number": "1",
+            "Section": "17",
+            "Paragraph": "c",
+            "Subparagraph": "(5)",
+            "Publisher": "CFTC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [
+        {
+          "from": "NetCapitalUnderCommodityExchangeActComputation",
+          "to": "RequiredNetCapitalUnderCommodityExchangeAct1",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "NetCapitalUnderCommodityExchangeActComputation",
+          "to": "NetCapitalExcessShortageUnderCommodityExchangeAct",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        }
+      ],
+      "definition_relationships": []
+    },
+    "StockRepurchaseProgramNumberOfSharesAuthorizedToBeRepurchased": {
+      "element": {
+        "name": "StockRepurchaseProgramNumberOfSharesAuthorizedToBeRepurchased",
+        "id": "srt_StockRepurchaseProgramNumberOfSharesAuthorizedToBeRepurchased",
+        "type": "xbrli:sharesItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Share Repurchase Program, Authorized, Number of Shares"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ShareRepurchaseProgramAxis": {
+      "element": {
+        "name": "ShareRepurchaseProgramAxis",
+        "id": "srt_ShareRepurchaseProgramAxis",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:dimensionItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Share Repurchase Program [Axis]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ShareRepurchaseProgramAxis",
+          "to": "ShareRepurchaseProgramDomain",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/Equity"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "ShareRepurchaseProgramAxis",
+          "to": "ShareRepurchaseProgramDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/EquityShareRepurchaseProgramTable"
+        },
+        {
+          "from": "ShareRepurchaseProgramAxis",
+          "to": "ShareRepurchaseProgramDomain",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/EquityShareRepurchaseProgramTable"
+        }
+      ]
+    },
+    "ShareRepurchaseProgramDomain": {
+      "element": {
+        "name": "ShareRepurchaseProgramDomain",
+        "id": "srt_ShareRepurchaseProgramDomain",
+        "type": "dtr-types:domainItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Share Repurchase Program [Domain]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "AlternativeNetCapitalRequirement1": {
+      "element": {
+        "name": "AlternativeNetCapitalRequirement1",
+        "id": "srt_AlternativeNetCapitalRequirement1",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Broker-Dealer, Minimum Net Capital Required, Alternative Standard, Total"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [
+        {
+          "from": "AlternativeNetCapitalRequirement1",
+          "to": "TwoPercentOfDebitItems",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        },
+        {
+          "from": "AlternativeNetCapitalRequirement1",
+          "to": "CapitalRequirementOfConsolidatedBrokerDealerSubsidiaryElectingAlternativeMethod",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/SRTCalculations",
+          "weight": 1.0
+        }
+      ],
+      "definition_relationships": []
+    },
+    "ReservesShareOfEquityMethodInvesteesNetProvedOilAndGasReserves": {
+      "element": {
+        "name": "ReservesShareOfEquityMethodInvesteesNetProvedOilAndGasReserves",
+        "id": "srt_ReservesShareOfEquityMethodInvesteesNetProvedOilAndGasReserves",
+        "type": "dtr-types:volumeItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Reserves, Share of Equity Method Investee's Net Proved Oil and Gas Reserves"
+        },
+        "references": [
+          {
+            "Name": "Form 20-F",
+            "Number": "Part II",
+            "Section": "Item 18",
+            "Subparagraph": "(Instruction 2)",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MinimumNetCapitalRequiredForEntity1": {
+      "element": {
+        "name": "MinimumNetCapitalRequiredForEntity1",
+        "id": "srt_MinimumNetCapitalRequiredForEntity1",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Minimum Net Capital Required, Parent, Aggregate Indebtedness Standard"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MinimumNetCapitalRequiredForBrokerDealerSubsidiary1": {
+      "element": {
+        "name": "MinimumNetCapitalRequiredForBrokerDealerSubsidiary1",
+        "id": "srt_MinimumNetCapitalRequiredForBrokerDealerSubsidiary1",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Broker-Dealer, Minimum Net Capital Required, Broker-Dealer Subsidiary, Aggregate Indebtedness Standard"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "MinimumNetCapitalRequired1": {
+      "element": {
+        "name": "MinimumNetCapitalRequired1",
+        "id": "srt_MinimumNetCapitalRequired1",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "totalLabel": "Broker-Dealer, Minimum Net Capital Required, Aggregate Indebtedness Standard, Total"
+        },
+        "references": [
+          {
+            "Name": "Rule 15c3-1",
+            "Number": "240",
+            "Section": "15c3-1",
+            "Publisher": "SEC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [
+        {
+          "from": "MinimumNetCapitalRequired1",
+          "to": "MinimumNetCapitalRequiredForEntity1",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers",
+          "weight": 1.0
+        },
+        {
+          "from": "MinimumNetCapitalRequired1",
+          "to": "MinimumNetCapitalRequiredForBrokerDealerSubsidiary1",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/FinancialServicesBrokersAndDealers",
+          "weight": 1.0
+        }
+      ],
+      "definition_relationships": []
+    },
+    "RequiredNetCapitalUnderCommodityExchangeAct1": {
+      "element": {
+        "name": "RequiredNetCapitalUnderCommodityExchangeAct1",
+        "id": "srt_RequiredNetCapitalUnderCommodityExchangeAct1",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Futures Commission Merchant, Commodity Exchange Act, Required Net Capital"
+        },
+        "references": [
+          {
+            "Name": "CFTC Regulation",
+            "Number": "1",
+            "Section": "17",
+            "Paragraph": "a",
+            "Subparagraph": "(1)(i)",
+            "Publisher": "CFTC"
+          }
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "StockRepurchaseProgramExpirationDate": {
+      "element": {
+        "name": "StockRepurchaseProgramExpirationDate",
+        "id": "srt_StockRepurchaseProgramExpirationDate",
+        "type": "xbrli:dateItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Share Repurchase Program, Expiration Date"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "StockRepurchaseProgramAuthorizedAmount1": {
+      "element": {
+        "name": "StockRepurchaseProgramAuthorizedAmount1",
+        "id": "srt_StockRepurchaseProgramAuthorizedAmount1",
+        "type": "xbrli:monetaryItemType",
+        "abstract": false,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "instant",
+        "balance": "credit",
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Share Repurchase Program, Authorized, Amount"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ShareRepurchaseProgramTable": {
+      "element": {
+        "name": "ShareRepurchaseProgramTable",
+        "id": "srt_ShareRepurchaseProgramTable",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrldt:hypercubeItem",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Share Repurchase Program [Table]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ShareRepurchaseProgramTable",
+          "to": "ShareRepurchaseProgramAxis",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/Equity"
+        },
+        {
+          "from": "ShareRepurchaseProgramTable",
+          "to": "ShareRepurchaseProgramLineItems",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/Equity"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "ShareRepurchaseProgramTable",
+          "to": "ShareRepurchaseProgramAxis",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/EquityShareRepurchaseProgramTable"
+        }
+      ]
+    },
+    "ShareRepurchaseProgramAbstract": {
+      "element": {
+        "name": "ShareRepurchaseProgramAbstract",
+        "id": "srt_ShareRepurchaseProgramAbstract",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Share Repurchase Program [Abstract]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ShareRepurchaseProgramAbstract",
+          "to": "ShareRepurchaseProgramTable",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/Equity"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": []
+    },
+    "ShareRepurchaseProgramLineItems": {
+      "element": {
+        "name": "ShareRepurchaseProgramLineItems",
+        "id": "srt_ShareRepurchaseProgramLineItems",
+        "type": "xbrli:stringItemType",
+        "abstract": true,
+        "nillable": true,
+        "substitution_group": "xbrli:item",
+        "period_type": "duration",
+        "balance": null,
+        "namespace": "http://fasb.org/srt/2025",
+        "description": "",
+        "labels": {
+          "label": "Share Repurchase Program [Line Items]"
+        },
+        "references": [
+          {}
+        ]
+      },
+      "presentation_relationships": [
+        {
+          "from": "ShareRepurchaseProgramLineItems",
+          "to": "StockRepurchaseProgramAuthorizedAmount1",
+          "order": 10.0,
+          "role": "http://fasb.org/srt/role/disclosure/Equity"
+        },
+        {
+          "from": "ShareRepurchaseProgramLineItems",
+          "to": "StockRepurchaseProgramNumberOfSharesAuthorizedToBeRepurchased",
+          "order": 20.0,
+          "role": "http://fasb.org/srt/role/disclosure/Equity"
+        },
+        {
+          "from": "ShareRepurchaseProgramLineItems",
+          "to": "StockRepurchaseProgramExpirationDate",
+          "order": 30.0,
+          "role": "http://fasb.org/srt/role/disclosure/Equity"
+        }
+      ],
+      "calculation_relationships": [],
+      "definition_relationships": [
+        {
+          "from": "ShareRepurchaseProgramLineItems",
+          "to": "ShareRepurchaseProgramTable",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/EquityShareRepurchaseProgramTable"
+        },
+        {
+          "from": "ShareRepurchaseProgramLineItems",
+          "to": "StockRepurchaseProgramAuthorizedAmount1",
+          "order": 1.0,
+          "role": "http://fasb.org/srt/role/disclosure/EquityShareRepurchaseProgramTable"
+        },
+        {
+          "from": "ShareRepurchaseProgramLineItems",
+          "to": "StockRepurchaseProgramNumberOfSharesAuthorizedToBeRepurchased",
+          "order": 2.0,
+          "role": "http://fasb.org/srt/role/disclosure/EquityShareRepurchaseProgramTable"
+        },
+        {
+          "from": "ShareRepurchaseProgramLineItems",
+          "to": "StockRepurchaseProgramExpirationDate",
+          "order": 3.0,
+          "role": "http://fasb.org/srt/role/disclosure/EquityShareRepurchaseProgramTable"
+        }
+      ]
+    }
+  }
+}
